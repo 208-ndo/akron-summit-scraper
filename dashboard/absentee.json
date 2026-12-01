@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T20:01:11.554060+00:00",
+  "fetched_at": "2026-12-01T01:02:59.631523+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "absentee",
   "description": "\ud83d\udced Owner mailing address differs from property",
@@ -45,8 +45,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "sheriff_sale",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -102,9 +102,9 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 5,
-      "auction_countdown": "5 days left",
-      "auction_urgency": "warn",
+      "auction_days_until": 3,
+      "auction_countdown": "3 days left",
+      "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
       "foreclosure_notice_date": "",
@@ -143,7 +143,7 @@
     {
       "doc_num": "CV2026 04 1450",
       "doc_type": "TAXDEED",
-      "filed": "2026-11-29",
+      "filed": "2026-12-01",
       "cat": "TAXDEED",
       "cat_label": "Tax Deed",
       "first_seen_date": "2026-11-03",
@@ -234,12 +234,12 @@
       "sheriff_sale_date": "2026-12-01",
       "appraised_value": null,
       "lender": "Summit County Fiscal Office",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 0,
+      "auction_countdown": "Auction today",
       "auction_urgency": "hot",
       "foreclosure_stage": "Tax foreclosure sheriff-sale notice",
       "foreclosure_case_number": "CV2026 04 1450",
-      "foreclosure_notice_date": "2026-11-29",
+      "foreclosure_notice_date": "2026-12-01",
       "code_violation_case": "",
       "code_violation_date": "",
       "decedent_name": "",
@@ -275,7 +275,7 @@
     {
       "doc_num": "CV2026 03 1029",
       "doc_type": "TAXDEED",
-      "filed": "2026-11-29",
+      "filed": "2026-12-01",
       "cat": "TAXDEED",
       "cat_label": "Tax Deed",
       "first_seen_date": "2026-11-03",
@@ -366,12 +366,12 @@
       "sheriff_sale_date": "2026-12-01",
       "appraised_value": null,
       "lender": "Summit County Fiscal Office",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 0,
+      "auction_countdown": "Auction today",
       "auction_urgency": "hot",
       "foreclosure_stage": "Tax foreclosure sheriff-sale notice",
       "foreclosure_case_number": "CV2026 03 1029",
-      "foreclosure_notice_date": "2026-11-29",
+      "foreclosure_notice_date": "2026-12-01",
       "code_violation_case": "",
       "code_violation_date": "",
       "decedent_name": "",
@@ -442,8 +442,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -574,8 +574,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -837,8 +837,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -1108,8 +1108,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -1239,8 +1239,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -1638,8 +1638,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
