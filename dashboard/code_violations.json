@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T09:14:57.764492+00:00",
+  "fetched_at": "2026-12-02T10:13:56.528330+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "code_violations",
   "description": "\ud83c\udfda City-declared nuisance / housing code violations \u2014 repair or sell",
@@ -918,8 +918,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "code_violation",
-        "cash_buyer"
+        "cash_buyer",
+        "code_violation"
       ],
       "distress_count": 2,
       "hot_stack": true,
