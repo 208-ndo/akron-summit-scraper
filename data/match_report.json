@@ -1,15 +1,55 @@
 {
   "matched": 0,
-  "unmatched": 164,
+  "unmatched": 161,
   "with_address": 0,
   "with_mail_address": 0,
   "match_methods": {
-    "unmatched": 164
+    "unmatched": 161
   },
   "sample_unmatched": [
     {
       "doc_num": "BAILES 12",
       "owner": "John Bailes"
+    },
+    {
+      "doc_num": "RINGER 12",
+      "owner": "Randy Ringer"
+    },
+    {
+      "doc_num": "KINNEY 12",
+      "owner": "Beth A Kinney"
+    },
+    {
+      "doc_num": "FLETCHER 12",
+      "owner": "Hollye M Fletcher"
+    },
+    {
+      "doc_num": "PLANCSAK 12",
+      "owner": "Melanie Plancsak"
+    },
+    {
+      "doc_num": "ALLSHOUSE 12",
+      "owner": "Elizabeth Allshouse"
+    },
+    {
+      "doc_num": "REEVES 12",
+      "owner": "Rodney D Reeves"
+    },
+    {
+      "doc_num": "ARRINGTON 12",
+      "owner": "Christine Arrington"
+    },
+    {
+      "doc_num": "SHUKYS 12",
+      "owner": "Travis E Shukys"
+    },
+    {
+      "doc_num": "BIRCH 12",
+      "owner": "Matthew J Birch"
+    },
+    {
+      "doc_num": "RICKETSON 12",
+      "owner": "Tammy A Ricketson"
     },
     {
       "doc_num": "MCKEOWN 12",
@@ -56,58 +96,18 @@
       "owner": "Robert M Mefee"
     },
     {
-      "doc_num": "WATERS 12",
-      "owner": "Dominique K Waters"
-    },
-    {
       "doc_num": "LUKOSAVICH 12",
       "owner": "Mark E Lukosavich"
     },
     {
+      "doc_num": "WATERS 12",
+      "owner": "Dominique K Waters"
+    },
+    {
       "doc_num": "STOHOVITCH 12",
       "owner": "Rosemary Stohovitch"
-    },
-    {
-      "doc_num": "LOWE 12",
-      "owner": "Christopher Lowe"
-    },
-    {
-      "doc_num": "RASNER 12",
-      "owner": "Olga Rasner"
-    },
-    {
-      "doc_num": "FITCH 12",
-      "owner": "William T Fitch"
-    },
-    {
-      "doc_num": "MALEN 12",
-      "owner": "Marko Malen"
-    },
-    {
-      "doc_num": "POCOCK 12",
-      "owner": "Logan Pocock"
-    },
-    {
-      "doc_num": "WEAVER 12",
-      "owner": "Kayla M Weaver"
-    },
-    {
-      "doc_num": "WATTERS 12",
-      "owner": "Nicole V Watters"
-    },
-    {
-      "doc_num": "NIECIECKI 12",
-      "owner": "Rebecca Nieciecki"
-    },
-    {
-      "doc_num": "SCHREINER 12",
-      "owner": "Jerri Schreiner"
-    },
-    {
-      "doc_num": "ROCKHOLD 12",
-      "owner": "Deborah Rockhold"
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-03T14:33:18.851610+00:00"
+  "generated_at": "2026-12-03T20:27:47.371521+00:00"
 }
