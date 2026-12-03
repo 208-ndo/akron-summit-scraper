@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T15:58:09.357464+00:00",
+  "fetched_at": "2026-12-03T14:33:14.969554+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "hot_stack",
   "description": "\ud83d\udd25 2+ distress signals \u2014 highest priority",
@@ -46,9 +46,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -103,8 +103,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 120000.0,
       "lender": "Oak Knolls Condo Unit Owners' Assoc",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -182,9 +182,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -239,8 +239,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 48000.0,
       "lender": "CL Fund 3 LLC",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -317,9 +317,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -374,8 +374,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 51000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -452,9 +452,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -509,8 +509,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -582,9 +582,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -635,8 +635,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -708,9 +708,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -761,8 +761,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -837,8 +837,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -969,8 +969,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -1157,7 +1157,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 225000.0,
       "lender": "Mustique Holdings LLC",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -1289,7 +1289,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 516000.0,
       "lender": "The Huntington Natl Bk",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -1421,7 +1421,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 1200000.0,
       "lender": "Civista Bk",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -1553,7 +1553,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 243000.0,
       "lender": "MidFirst Bk",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -1685,7 +1685,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 231000.0,
       "lender": "US Bank Trust NA",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -1817,7 +1817,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 249000.0,
       "lender": "Wilmington Savings Fund Society FSB",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -1949,7 +1949,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 555000.0,
       "lender": "Selene Finance LP",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -2089,7 +2089,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 276000.0,
       "lender": "US Bk NA",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -2221,7 +2221,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 225000.0,
       "lender": "Deutsche Bk Trust Co",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -2353,8 +2353,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 258000.0,
       "lender": "Trails Crossing at Eaton Estate Homeowners' Assoc Inc",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -2485,8 +2485,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 240000.0,
       "lender": "Crosscounty Mtg LLC",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -2618,8 +2618,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 270000.0,
       "lender": "CrossCountry Mtg LLC",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -2751,8 +2751,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 201000.0,
       "lender": "PennyMac Loan Srvs LLC",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -2884,8 +2884,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 420000.0,
       "lender": "Independent Bk",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -3017,8 +3017,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 330000.0,
       "lender": "Nationstar Mtg LLC",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -3093,8 +3093,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -3224,8 +3224,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -3356,8 +3356,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -3495,8 +3495,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -3681,7 +3681,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 111000.0,
       "lender": "PennyMac Loan Srvs LLC",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -3811,7 +3811,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 150000.0,
       "lender": "DAB Essex Mtg Data Mtg Inc",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -3941,7 +3941,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 138000.0,
       "lender": "Nationstar Mtg LLC",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4071,7 +4071,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 123000.0,
       "lender": "PennyMac Loan Srvs LLC",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4202,7 +4202,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 174000.0,
       "lender": "Ruoff Mtg Co Inc",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4333,7 +4333,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 168000.0,
       "lender": "CrossCountry Mtg LLC",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4463,7 +4463,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 120000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4594,7 +4594,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 174000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4724,7 +4724,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 126000.0,
       "lender": "PNC Bk NA",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4856,7 +4856,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 150000.0,
       "lender": "Wildcat Lending Funding Two LP",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -4986,7 +4986,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 102000.0,
       "lender": "Loan Funder LLC",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -5117,7 +5117,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 171000.0,
       "lender": "Sun West Mtg Co Inc",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -5249,7 +5249,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 129000.0,
       "lender": "Red Oak Ventures LLC",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -5379,7 +5379,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 120000.0,
       "lender": "NewRez LLC dba",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -5529,8 +5529,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 141000.0,
       "lender": "Crosscountry Mtg LLC",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -5659,8 +5659,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 129000.0,
       "lender": "The Huntington Natl Bk",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -5789,8 +5789,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 129000.0,
       "lender": "The Huntington Natl Bk",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -5920,8 +5920,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 165000.0,
       "lender": "US Bank Trust NA",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6050,8 +6050,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 111000.0,
       "lender": "The Huntington Natl Bk",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6181,8 +6181,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 171000.0,
       "lender": "Rocket Mtg LLC",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6312,8 +6312,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 105000.0,
       "lender": "Nationstar Mtg LLC",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6443,8 +6443,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 144000.0,
       "lender": "Towd Point Mtg Trust 2019-3, etc",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6574,8 +6574,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 138000.0,
       "lender": "Freedom Mtg Corp",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6707,8 +6707,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 108000.0,
       "lender": "WBL SPO III LLC",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6838,8 +6838,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 108000.0,
       "lender": "Select Portfolio Srving Inc",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6969,8 +6969,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 150000.0,
       "lender": "US Bank Trust NA",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -7044,8 +7044,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7184,8 +7184,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7314,8 +7314,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7500,7 +7500,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 84000.0,
       "lender": "JPMorgan Chase Bk NA",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -7630,7 +7630,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 90000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -7762,7 +7762,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 57000.0,
       "lender": "Wilmington Savings Fund Society FSB",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -7892,7 +7892,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 78000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8022,7 +8022,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 90000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8152,7 +8152,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 90000.0,
       "lender": "Fifth Third Bk",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8282,7 +8282,7 @@
       "sheriff_sale_date": "2027-01-15",
       "appraised_value": 69000.0,
       "lender": "Wildcat Lending Funding Two LP",
-      "auction_days_until": 44,
+      "auction_days_until": 43,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8412,7 +8412,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 45000.0,
       "lender": "JPMorgan Mtg Trust",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8542,7 +8542,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 48000.0,
       "lender": "MidFirst Bk",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8672,7 +8672,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 96000.0,
       "lender": "Crosscounty Mtg LLC",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8804,7 +8804,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 51000.0,
       "lender": "US Bank Trust NA",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -8936,7 +8936,7 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": 75000.0,
       "lender": "Red Oak Ventures LLC",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -9066,8 +9066,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 60000.0,
       "lender": "Wilmington Savings Fund Society FSB",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -9196,8 +9196,8 @@
       "sheriff_sale_date": "2026-12-18",
       "appraised_value": 93000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -9327,8 +9327,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 72000.0,
       "lender": "US Bank Trust NA",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -9458,8 +9458,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 45000.0,
       "lender": "Dors Consulting Group LLC",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -9591,8 +9591,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 48000.0,
       "lender": "WBL SPO III LLC",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -9722,8 +9722,8 @@
       "sheriff_sale_date": "2026-12-11",
       "appraised_value": 75000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 9,
-      "auction_countdown": "9 days left",
+      "auction_days_until": 8,
+      "auction_countdown": "8 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -9853,8 +9853,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 75000.0,
       "lender": "US Bank NA",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -9984,8 +9984,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 51000.0,
       "lender": "Fifth Third Bk NA",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -10058,8 +10058,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -10194,8 +10194,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -10322,8 +10322,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -10450,8 +10450,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -10635,8 +10635,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 36000.0,
       "lender": "Lakeview Loan Srving LLC",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -10765,8 +10765,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 36000.0,
       "lender": "US Bank Trust Co NA",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -10895,8 +10895,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 39000.0,
       "lender": "CitiBank NA",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -11025,8 +11025,8 @@
       "sheriff_sale_date": "2026-12-04",
       "appraised_value": 30000.0,
       "lender": "US Bank Trust NA",
-      "auction_days_until": 2,
-      "auction_countdown": "2 days left",
+      "auction_days_until": 1,
+      "auction_countdown": "1 day left",
       "auction_urgency": "hot",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -11097,8 +11097,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11226,8 +11226,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11352,8 +11352,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11478,8 +11478,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11604,8 +11604,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11729,8 +11729,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11854,8 +11854,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11979,8 +11979,8 @@
       "match_score": 0.9,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12103,8 +12103,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12279,7 +12279,7 @@
       "sheriff_sale_date": "2027-01-22",
       "appraised_value": 0.0,
       "lender": "Stow Estates MHC LLC",
-      "auction_days_until": 51,
+      "auction_days_until": 50,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -12351,8 +12351,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12483,8 +12483,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12615,8 +12615,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "code_violation"
+        "code_violation",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12865,8 +12865,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12989,8 +12989,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13115,8 +13115,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13208,7 +13208,7 @@
     {
       "doc_num": "VACLAND-0101811",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -13240,8 +13240,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13331,7 +13331,7 @@
     {
       "doc_num": "VACLAND-0400149",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -13363,8 +13363,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13454,7 +13454,7 @@
     {
       "doc_num": "VACLAND-1901366",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -13486,8 +13486,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13577,7 +13577,7 @@
     {
       "doc_num": "VACLAND-1901367",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -13609,8 +13609,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13700,7 +13700,7 @@
     {
       "doc_num": "VACLAND-1903436",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -13732,8 +13732,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13823,7 +13823,7 @@
     {
       "doc_num": "VACLAND-1905499",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -13855,8 +13855,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -13946,7 +13946,7 @@
     {
       "doc_num": "VACLAND-2200346",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -13978,8 +13978,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14069,7 +14069,7 @@
     {
       "doc_num": "VACLAND-2806767",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -14101,8 +14101,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14192,7 +14192,7 @@
     {
       "doc_num": "VACLAND-4504875",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -14224,8 +14224,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14315,7 +14315,7 @@
     {
       "doc_num": "VACLAND-5102230",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -14347,8 +14347,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14438,7 +14438,7 @@
     {
       "doc_num": "VACLAND-5700626",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -14470,8 +14470,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14561,7 +14561,7 @@
     {
       "doc_num": "VACLAND-6739639",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -14593,8 +14593,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14684,7 +14684,7 @@
     {
       "doc_num": "VACLAND-6804680",
       "doc_type": "VACLAND",
-      "filed": "2026-12-02",
+      "filed": "2026-12-03",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -14716,8 +14716,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14837,8 +14837,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -14960,8 +14960,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -15083,8 +15083,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -15208,8 +15208,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
