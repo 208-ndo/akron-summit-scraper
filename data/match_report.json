@@ -1,10 +1,10 @@
 {
   "matched": 0,
-  "unmatched": 107,
+  "unmatched": 102,
   "with_address": 0,
   "with_mail_address": 0,
   "match_methods": {
-    "unmatched": 107
+    "unmatched": 102
   },
   "sample_unmatched": [
     {
@@ -32,16 +32,16 @@
       "owner": "Crystal K Mork"
     },
     {
-      "doc_num": "LEAP 12",
-      "owner": "Ronald W Leap"
+      "doc_num": "2026 AT 10",
+      "owner": ""
     },
     {
-      "doc_num": "BATTERING 12",
-      "owner": "Sheila M Battering"
+      "doc_num": "2026 AT 10",
+      "owner": ""
     },
     {
-      "doc_num": "DIGENNARO 12",
-      "owner": "Melissa M Digennaro"
+      "doc_num": "2026 AT 10",
+      "owner": ""
     },
     {
       "doc_num": "2026 AT 10",
@@ -109,5 +109,5 @@
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-05T20:06:21.649927+00:00"
+  "generated_at": "2026-12-06T20:04:41.614296+00:00"
 }
