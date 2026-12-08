@@ -1,39 +1,39 @@
 {
   "matched": 0,
-  "unmatched": 109,
+  "unmatched": 105,
   "with_address": 0,
   "with_mail_address": 0,
   "match_methods": {
-    "unmatched": 109
+    "unmatched": 105
   },
   "sample_unmatched": [
+    {
+      "doc_num": "QUESENBERRY 12",
+      "owner": "Unk Heirs At Law Of The Estate Of Carl D. Quesenberry"
+    },
+    {
+      "doc_num": "MINOR 12",
+      "owner": "Noelle A. Jones, A Minor"
+    },
+    {
+      "doc_num": "PCF1-T1-R19",
+      "owner": "Goon Concrete Services Llc"
+    },
+    {
+      "doc_num": "GUITON 12",
+      "owner": "Kathleen Guiton"
+    },
     {
       "doc_num": "SILVERA 12",
       "owner": "Richard Silvera"
     },
     {
-      "doc_num": "GARRETSON 12",
-      "owner": "Carole Garretson"
+      "doc_num": "2026 AT 10",
+      "owner": ""
     },
     {
-      "doc_num": "LIABI 12",
-      "owner": "Rgh-Cuyahoga Ltd., An Ohio Limited Liabi"
-    },
-    {
-      "doc_num": "TAPLEY 12",
-      "owner": "Danny Tapley"
-    },
-    {
-      "doc_num": "BONKER 12",
-      "owner": "Brian Bonker"
-    },
-    {
-      "doc_num": "BALDRIDGE 12",
-      "owner": "Stephanie J. Baldridge"
-    },
-    {
-      "doc_num": "MORK 12",
-      "owner": "Crystal K Mork"
+      "doc_num": "2026 AT 10",
+      "owner": ""
     },
     {
       "doc_num": "2026 AT 10",
@@ -109,5 +109,5 @@
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-08T06:45:05.725728+00:00"
+  "generated_at": "2026-12-08T23:07:57.250167+00:00"
 }
