@@ -1,11 +1,11 @@
 {
   "summit": {
-    "data_updated_at": "2026-12-08T01:21:35.594408+00:00",
-    "last_checked_at": "2026-12-08T01:22:05+00:00",
+    "data_updated_at": "2026-12-08T06:44:44.148473+00:00",
+    "last_checked_at": "2026-12-08T06:45:13+00:00",
     "source_dataset_date": "",
     "status": "success_updated",
     "message": "summit refresh ran and found updated data",
-    "records_before": 45954,
+    "records_before": 46820,
     "records_after": 46820,
     "new_today": 10,
     "error": ""
