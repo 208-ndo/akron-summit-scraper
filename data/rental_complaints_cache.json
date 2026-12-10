@@ -4676,5 +4676,21 @@
     "source_url": "https://ari.akronohio.gov/",
     "searched_address": "158 1ST ST",
     "checked_at": "2026-11-18T20:08:44.068666+00:00"
+  },
+  "1141 TRIPLETT": {
+    "source_url": "https://ari.akronohio.gov/propertyDetails?id=60796",
+    "address": "1141 Triplett Blvd Akron, OH",
+    "owner": "Ruthenberg, Ronald",
+    "open_complaints": 0,
+    "resolved_complaints": 0,
+    "rental_complaint": false,
+    "raw_text": "Property Details Akron Rental Information Search Property Address 1141 Triplett Blvd Akron, OH Property Owner Ruthenberg, Ronald Complaints (last two years) 0 Open complaints 0 Resolved complaints Contact Us City of Akron 311 Akron, Ohio 2023 All Rights Reserved",
+    "checked_at": "2026-12-10T02:26:57.984990+00:00"
+  },
+  "1450 7TH": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "1450 7TH ST",
+    "checked_at": "2026-12-10T02:26:58.433485+00:00"
   }
 }

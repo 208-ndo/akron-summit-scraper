@@ -1,12 +1,16 @@
 {
   "matched": 0,
   "unmatched": 107,
-  "with_address": 0,
-  "with_mail_address": 0,
+  "with_address": 4,
+  "with_mail_address": 4,
   "match_methods": {
     "unmatched": 107
   },
   "sample_unmatched": [
+    {
+      "doc_num": "BICA 12",
+      "owner": "Shannon Bica"
+    },
     {
       "doc_num": "BOND 12",
       "owner": "Antonio Bond"
@@ -16,11 +20,7 @@
       "owner": "Unk Heirs At Law Of The Estate Of Carl D. Quesenberry"
     },
     {
-      "doc_num": "MINOR 12",
-      "owner": "Noelle A. Jones, A Minor"
-    },
-    {
-      "doc_num": "PCF1-T1-R20",
+      "doc_num": "PCF1-T1-R37",
       "owner": "Goon Concrete Services Llc"
     },
     {
@@ -109,5 +109,5 @@
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-09T04:26:29.739815+00:00"
+  "generated_at": "2026-12-10T02:27:24.699256+00:00"
 }
