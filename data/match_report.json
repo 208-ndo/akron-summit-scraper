@@ -1,35 +1,35 @@
 {
   "matched": 0,
-  "unmatched": 107,
+  "unmatched": 104,
   "with_address": 4,
   "with_mail_address": 4,
   "match_methods": {
-    "unmatched": 107
+    "unmatched": 104
   },
   "sample_unmatched": [
     {
-      "doc_num": "BICA 12",
-      "owner": "Shannon Bica"
+      "doc_num": "BAUER 12",
+      "owner": "Ralph Bauer"
     },
     {
-      "doc_num": "BOND 12",
-      "owner": "Antonio Bond"
+      "doc_num": "MURVINE 12",
+      "owner": "Dawn Murvine"
     },
     {
-      "doc_num": "QUESENBERRY 12",
-      "owner": "Unk Heirs At Law Of The Estate Of Carl D. Quesenberry"
+      "doc_num": "MORRIS 12",
+      "owner": "Dawn Hamrick"
     },
     {
-      "doc_num": "PCF1-T1-R37",
-      "owner": "Goon Concrete Services Llc"
+      "doc_num": "HERVET 12",
+      "owner": "Stacy Hervet"
     },
     {
-      "doc_num": "GUITON 12",
-      "owner": "Kathleen Guiton"
+      "doc_num": "SWYERS 12",
+      "owner": "Christine L Swyers"
     },
     {
-      "doc_num": "SILVERA 12",
-      "owner": "Richard Silvera"
+      "doc_num": "DUVE 12",
+      "owner": "Stephanie Duve"
     },
     {
       "doc_num": "2026 AT 10",
@@ -109,5 +109,5 @@
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-10T08:44:56.359836+00:00"
+  "generated_at": "2026-12-11T05:21:39.285912+00:00"
 }
