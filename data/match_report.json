@@ -1,19 +1,31 @@
 {
   "matched": 0,
-  "unmatched": 104,
+  "unmatched": 114,
   "with_address": 4,
   "with_mail_address": 4,
   "match_methods": {
-    "unmatched": 104
+    "unmatched": 114
   },
   "sample_unmatched": [
     {
-      "doc_num": "BAUER 12",
-      "owner": "Ralph Bauer"
+      "doc_num": "CIPTAK 12",
+      "owner": "Kerry Robert Ciptak"
     },
     {
-      "doc_num": "MURVINE 12",
-      "owner": "Dawn Murvine"
+      "doc_num": "WIGHAM 12",
+      "owner": "Teonia Wigham"
+    },
+    {
+      "doc_num": "MCLAUGHLIN 12",
+      "owner": "Diane Mclaughlin"
+    },
+    {
+      "doc_num": "NASHBELL 12",
+      "owner": "Clara Nashbell"
+    },
+    {
+      "doc_num": "COMPANY 12",
+      "owner": "Emmett Equipment Company"
     },
     {
       "doc_num": "MORRIS 12",
@@ -26,18 +38,6 @@
     {
       "doc_num": "SWYERS 12",
       "owner": "Christine L Swyers"
-    },
-    {
-      "doc_num": "DUVE 12",
-      "owner": "Stephanie Duve"
-    },
-    {
-      "doc_num": "2026 AT 10",
-      "owner": ""
-    },
-    {
-      "doc_num": "2026 AT 10",
-      "owner": ""
     },
     {
       "doc_num": "2026 AT 10",
@@ -109,5 +109,5 @@
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-11T10:04:18.615513+00:00"
+  "generated_at": "2026-12-12T05:10:32.058863+00:00"
 }
