@@ -11,14 +11,14 @@
     "error": ""
   },
   "cuyahoga": {
-    "data_updated_at": "2026-12-14T03:20:33+00:00",
-    "last_checked_at": "2026-12-14T03:21:00+00:00",
+    "data_updated_at": "2026-12-15T09:32:16+00:00",
+    "last_checked_at": "2026-12-15T09:32:47+00:00",
     "source_dataset_date": "",
     "status": "success_updated",
     "message": "cuyahoga refresh ran and found updated data",
     "records_before": 11768,
-    "records_after": 11768,
-    "new_today": 0,
+    "records_after": 11777,
+    "new_today": 9,
     "error": ""
   },
   "montgomery": {
