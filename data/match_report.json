@@ -1,27 +1,35 @@
 {
   "matched": 0,
-  "unmatched": 117,
+  "unmatched": 109,
   "with_address": 4,
   "with_mail_address": 4,
   "match_methods": {
-    "unmatched": 117
+    "unmatched": 109
   },
   "sample_unmatched": [
+    {
+      "doc_num": "PCF1-T1-R2",
+      "owner": "Vale Roofing Company, Inc"
+    },
+    {
+      "doc_num": "FINNEY 12",
+      "owner": "Lorie Finney"
+    },
+    {
+      "doc_num": "HAREN 12",
+      "owner": "Nicholas P Haren"
+    },
     {
       "doc_num": "SCHOENTHAL 12",
       "owner": "Ronald Schoenthal"
     },
     {
-      "doc_num": "DUFFY 12",
-      "owner": "Alice L. Duffy"
-    },
-    {
-      "doc_num": "GANZHORN 12",
-      "owner": "Patricia A. Meister-Ganzhorn"
-    },
-    {
       "doc_num": "MCELROY 12",
       "owner": "Darius Mcelroy"
+    },
+    {
+      "doc_num": "DUFFY 12",
+      "owner": "Alice L. Duffy"
     },
     {
       "doc_num": "MCMANAMON 12",
@@ -98,16 +106,8 @@
     {
       "doc_num": "2027 AT 10",
       "owner": ""
-    },
-    {
-      "doc_num": "2027 AT 10",
-      "owner": ""
-    },
-    {
-      "doc_num": "2027 AT 10",
-      "owner": ""
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-17T01:14:37.547272+00:00"
+  "generated_at": "2026-12-17T17:48:13.110576+00:00"
 }
