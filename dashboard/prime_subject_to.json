@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T17:48:10.715077+00:00",
+  "fetched_at": "2026-12-17T23:09:44.668643+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "prime_subject_to",
   "description": "\u2b50 Prime subject-to deals \u2014 high equity + motivated seller (score \u226570)",
@@ -45,8 +45,8 @@
       "with_address": 1,
       "distress_sources": [
         "foreclosure",
-        "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "sheriff_sale"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -182,8 +182,8 @@
       "with_address": 1,
       "distress_sources": [
         "foreclosure",
-        "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "sheriff_sale"
       ],
       "distress_count": 3,
       "hot_stack": true,
