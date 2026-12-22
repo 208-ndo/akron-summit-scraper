@@ -1,12 +1,20 @@
 {
   "matched": 0,
-  "unmatched": 105,
+  "unmatched": 111,
   "with_address": 5,
   "with_mail_address": 4,
   "match_methods": {
-    "unmatched": 105
+    "unmatched": 111
   },
   "sample_unmatched": [
+    {
+      "doc_num": "WESTFALL 12",
+      "owner": "Tyler J Westfall"
+    },
+    {
+      "doc_num": "ROVTAR 12",
+      "owner": "Bob V Rovtar"
+    },
     {
       "doc_num": "PITINO 12",
       "owner": "Lucia Pitino"
@@ -98,16 +106,8 @@
     {
       "doc_num": "2027 AT 10",
       "owner": ""
-    },
-    {
-      "doc_num": "2027 AT 10",
-      "owner": ""
-    },
-    {
-      "doc_num": "CV2025 07 3078",
-      "owner": "Ronald R. Ruthenberg"
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-21T21:16:13.289659+00:00"
+  "generated_at": "2026-12-22T02:02:14.546166+00:00"
 }
