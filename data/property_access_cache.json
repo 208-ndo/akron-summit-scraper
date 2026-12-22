@@ -6634,7 +6634,11 @@
     "bathrooms": 2.0,
     "square_feet": 2095
   },
-  "6718364": {},
+  "6718364": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1340
+  },
   "6719868": {
     "bedrooms": 2.0,
     "bathrooms": 1.5,
@@ -7560,73 +7564,341 @@
     "bathrooms": 1.0,
     "square_feet": 1006
   },
-  "6810531": {},
-  "6810823": {},
-  "6811014": {},
-  "6811699": {},
-  "6812148": {},
-  "6812961": {},
-  "6813055": {},
-  "6814543": {},
-  "6814763": {},
-  "6815685": {},
-  "6816379": {},
-  "6816559": {},
-  "6817592": {},
-  "6818822": {},
-  "6820100": {},
-  "6820257": {},
-  "6821531": {},
-  "6822888": {},
-  "6823652": {},
-  "6824122": {},
-  "6825244": {},
-  "6826075": {},
-  "6826303": {},
-  "6827249": {},
-  "6829977": {},
-  "6831228": {},
-  "6832236": {},
-  "6832888": {},
-  "6833479": {},
-  "6835237": {},
-  "6836667": {},
-  "6837242": {},
-  "6837862": {},
-  "6838204": {},
-  "6838503": {},
-  "6839070": {},
-  "6700184": {},
-  "6700396": {},
-  "6700508": {},
-  "6700873": {},
-  "6703356": {},
-  "6703666": {},
-  "6704544": {},
-  "6706244": {},
-  "6706703": {},
-  "6707755": {},
-  "6709464": {},
-  "6709764": {},
-  "6711128": {},
-  "6711539": {},
-  "6712792": {},
-  "6712823": {},
-  "6712871": {},
-  "6713016": {},
-  "6713531": {},
-  "6713708": {},
-  "6713860": {},
-  "6715866": {},
-  "6718345": {},
-  "6718559": {},
-  "6720743": {},
-  "6721654": {},
-  "6723066": {},
-  "6723489": {},
-  "6723747": {},
-  "6724511": {},
-  "6725041": {},
+  "6810531": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 711
+  },
+  "6810823": {
+    "bedrooms": 1.0,
+    "bathrooms": 1.0,
+    "square_feet": 500
+  },
+  "6811014": {
+    "bedrooms": 4.0,
+    "bathrooms": 2.0,
+    "square_feet": 1534
+  },
+  "6811699": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 912
+  },
+  "6812148": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 725
+  },
+  "6812961": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1180
+  },
+  "6813055": {
+    "bedrooms": 4.0,
+    "bathrooms": 1.5,
+    "square_feet": 1625
+  },
+  "6814543": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 624
+  },
+  "6814763": {
+    "bedrooms": 4.0,
+    "bathrooms": 1.5,
+    "square_feet": 1530
+  },
+  "6815685": {
+    "bedrooms": 5.0,
+    "bathrooms": 2.0,
+    "square_feet": 1679
+  },
+  "6816379": {
+    "bedrooms": 2.0,
+    "bathrooms": 2.0,
+    "square_feet": 1497
+  },
+  "6816559": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 720
+  },
+  "6817592": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1168
+  },
+  "6818822": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1553
+  },
+  "6820100": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1423
+  },
+  "6820257": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1248
+  },
+  "6821531": {
+    "bedrooms": 4.0,
+    "bathrooms": 1.0,
+    "square_feet": 1200
+  },
+  "6822888": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 836
+  },
+  "6823652": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 850
+  },
+  "6824122": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1505
+  },
+  "6825244": {
+    "bedrooms": 4.0,
+    "bathrooms": 3.0,
+    "square_feet": 1625
+  },
+  "6826075": {
+    "bedrooms": 2.0,
+    "bathrooms": 2.0,
+    "square_feet": 780
+  },
+  "6826303": {
+    "bedrooms": 3.0,
+    "bathrooms": 2.0,
+    "square_feet": 1786
+  },
+  "6827249": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 806
+  },
+  "6829977": {
+    "bedrooms": 3.0,
+    "bathrooms": 2.0,
+    "square_feet": 2097
+  },
+  "6831228": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1200
+  },
+  "6832236": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1451
+  },
+  "6832888": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1098
+  },
+  "6833479": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1044
+  },
+  "6835237": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 600
+  },
+  "6836667": {
+    "bedrooms": 4.0,
+    "bathrooms": 2.0,
+    "square_feet": 1885
+  },
+  "6837242": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1017
+  },
+  "6837862": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 864
+  },
+  "6838204": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1216
+  },
+  "6838503": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1100
+  },
+  "6839070": {
+    "bedrooms": 5.0,
+    "bathrooms": 1.5,
+    "square_feet": 1056
+  },
+  "6700184": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1088
+  },
+  "6700396": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1192
+  },
+  "6700508": {
+    "bedrooms": 4.0,
+    "bathrooms": 2.0,
+    "square_feet": 1719
+  },
+  "6700873": {
+    "bedrooms": 1.0,
+    "bathrooms": 1.0,
+    "square_feet": 554
+  },
+  "6703356": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 731
+  },
+  "6703666": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1046
+  },
+  "6704544": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1386
+  },
+  "6706244": {
+    "bedrooms": 5.0,
+    "bathrooms": 2.0,
+    "square_feet": 1830
+  },
+  "6706703": {
+    "bedrooms": 2.0,
+    "bathrooms": 2.0,
+    "square_feet": 963
+  },
+  "6707755": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 861
+  },
+  "6709464": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1112
+  },
+  "6709764": {
+    "bedrooms": 2.0,
+    "bathrooms": 2.0,
+    "square_feet": 840
+  },
+  "6711128": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1391
+  },
+  "6711539": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1008
+  },
+  "6712792": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 888
+  },
+  "6712823": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1364
+  },
+  "6712871": {
+    "bedrooms": 4.0,
+    "bathrooms": 1.0,
+    "square_feet": 1161
+  },
+  "6713016": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 720
+  },
+  "6713531": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 912
+  },
+  "6713708": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1056
+  },
+  "6713860": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 960
+  },
+  "6715866": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1308
+  },
+  "6718345": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 887
+  },
+  "6718559": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 816
+  },
+  "6720743": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 968
+  },
+  "6721654": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1038
+  },
+  "6723066": {
+    "bedrooms": 5.0,
+    "bathrooms": 2.0,
+    "square_feet": 1448
+  },
+  "6723489": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1116
+  },
+  "6723747": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1284
+  },
+  "6724511": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 1140
+  },
+  "6725041": {
+    "bedrooms": 3.0,
+    "bathrooms": 2.0,
+    "square_feet": 1120
+  },
   "6725191": {
     "bedrooms": 3.0,
     "bathrooms": 1.0,
@@ -8232,7 +8504,11 @@
     "bathrooms": 1.0,
     "square_feet": 1008
   },
-  "6702498": {},
+  "6702498": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1008
+  },
   "6702657": {
     "bedrooms": 3.0,
     "bathrooms": 1.0,
@@ -8248,7 +8524,11 @@
     "bathrooms": 3.0,
     "square_feet": 2632
   },
-  "6704468": {},
+  "6704468": {
+    "bedrooms": 4.0,
+    "bathrooms": 1.0,
+    "square_feet": 1846
+  },
   "6704630": {
     "bedrooms": 2.0,
     "bathrooms": 1.0,
@@ -8284,8 +8564,16 @@
     "bathrooms": 2.0,
     "square_feet": 978
   },
-  "6709591": {},
-  "6709792": {},
+  "6709591": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1075
+  },
+  "6709792": {
+    "bedrooms": 4.0,
+    "bathrooms": 2.0,
+    "square_feet": 1323
+  },
   "6710206": {
     "bedrooms": 3.0,
     "bathrooms": 1.0,
@@ -8456,8 +8744,16 @@
     "bathrooms": 1.0,
     "square_feet": 1194
   },
-  "6735782": {},
-  "6735894": {},
+  "6735782": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1262
+  },
+  "6735894": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 910
+  },
   "6735918": {
     "bedrooms": 4.0,
     "bathrooms": 3.0,
@@ -8493,8 +8789,16 @@
     "bathrooms": 2.5,
     "square_feet": 1712
   },
-  "6739137": {},
-  "6739256": {},
+  "6739137": {
+    "bedrooms": 2.0,
+    "bathrooms": 2.0,
+    "square_feet": 1998
+  },
+  "6739256": {
+    "bedrooms": 3.0,
+    "bathrooms": 3.0,
+    "square_feet": 1754
+  },
   "6739611": {
     "bedrooms": 4.0,
     "bathrooms": 2.5,
@@ -8520,7 +8824,11 @@
     "bathrooms": 1.0,
     "square_feet": 824
   },
-  "6740548": {},
+  "6740548": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1130
+  },
   "6741530": {
     "bedrooms": 3.0,
     "bathrooms": 1.0,
@@ -8576,7 +8884,11 @@
     "bathrooms": 1.0,
     "square_feet": 1300
   },
-  "0104365": {},
+  "0104365": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 941
+  },
   "0104468": {
     "bedrooms": 3.0,
     "bathrooms": 1.0,
@@ -8647,7 +8959,11 @@
     "bathrooms": 2.0,
     "square_feet": 1600
   },
-  "0111197": {},
+  "0111197": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1264
+  },
   "0111288": {
     "bedrooms": 4.0,
     "bathrooms": 2.0,
@@ -8698,7 +9014,11 @@
     "bathrooms": 1.0,
     "square_feet": 1056
   },
-  "0113979": {},
+  "0113979": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1477
+  },
   "0115088": {
     "bedrooms": 4.0,
     "bathrooms": 1.5,
@@ -8754,7 +9074,11 @@
     "bathrooms": 1.0,
     "square_feet": 816
   },
-  "1507114": {},
+  "1507114": {
+    "bedrooms": 2.0,
+    "bathrooms": 2.5,
+    "square_feet": 1071
+  },
   "2000081": {
     "bedrooms": 2.0,
     "bathrooms": 1.0,
@@ -8890,12 +9214,36 @@
     "bathrooms": 1.0,
     "square_feet": 1040
   },
-  "0208751": {},
-  "0209325": {},
-  "0209880": {},
-  "0210926": {},
-  "0211119": {},
-  "0211888": {},
+  "0208751": {
+    "bedrooms": 4.0,
+    "bathrooms": 1.0,
+    "square_feet": 1120
+  },
+  "0209325": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.5,
+    "square_feet": 1066
+  },
+  "0209880": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.0,
+    "square_feet": 1056
+  },
+  "0210926": {
+    "bedrooms": 4.0,
+    "bathrooms": 1.5,
+    "square_feet": 2142
+  },
+  "0211119": {
+    "bedrooms": 2.0,
+    "bathrooms": 1.5,
+    "square_feet": 688
+  },
+  "0211888": {
+    "bedrooms": 3.0,
+    "bathrooms": 1.0,
+    "square_feet": 1092
+  },
   "0212734": {
     "bedrooms": 3.0,
     "bathrooms": 1.5,
