@@ -1,1 +1,702 @@
-[]
+[
+  {
+    "parcel_id": "6800061",
+    "owner": "LEVEY STEVE SV-SADLER",
+    "amount_owed": 4437.41,
+    "legal": "LOT 8 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800071",
+    "owner": "MCGOUGH JOSEPH H P",
+    "amount_owed": 378.42,
+    "legal": "LOT 115 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800194",
+    "owner": "NGUYEN CHUONG VAN NGUYEN BA THI OVERLOOK HTS",
+    "amount_owed": 674.8,
+    "legal": "LOT 28 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800228",
+    "owner": "HORVATH JOE HIGHLAND PK",
+    "amount_owed": 11.08,
+    "legal": "LOT 20 ALL KOHLER AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800229",
+    "owner": "HORVATH JOE HIGHLAND PK",
+    "amount_owed": 77.94,
+    "legal": "LOT 21 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800265",
+    "owner": "BCP AKRON PROPERTIES LLC TALL AC",
+    "amount_owed": 304.63,
+    "legal": "LOT 53 E OF RD W OF CORPN LINE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800267",
+    "owner": "BCP AKRON PROPERTIES LLC TALL AC",
+    "amount_owed": 64.89,
+    "legal": "LOT 52 E OF BRITAIN RD",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800305",
+    "owner": "AKRON MASSILLON RENTAL HOUSING LLC PORTAGE HTS",
+    "amount_owed": 979.47,
+    "legal": "LOT 65 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800446",
+    "owner": "AKRONBRITTAIN LLC",
+    "amount_owed": 1333.64,
+    "legal": "TR 5 LOT 6 S E PT SUB 6 NORTHVIEW AV",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800556",
+    "owner": "SKJ BROTHERS ROOFING CORPORATION NEVILLE",
+    "amount_owed": 1612.26,
+    "legal": "LOT 167 ALL KELLY AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800582",
+    "owner": "KYNNERSLEY LINDA S KYNNERSLEY THOMAS A SV-NEVILLE",
+    "amount_owed": 911.3,
+    "legal": "LOT 43 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800583",
+    "owner": "KYNNERSLEY LINDA S KYNNERSLEY THOMAS A NEVILLE",
+    "amount_owed": 83.17,
+    "legal": "LOT 42 E 1/2 NEVILLE AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800655",
+    "owner": "LAJUDICE MARK P LAJUDICE ANTHONY J WOODSDALE SUBDN #3",
+    "amount_owed": 64.49,
+    "legal": "LOT 12 S 5FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800656",
+    "owner": "LAJUDICE MARK P LAJUDICE ANTHONY J WOODSDALE SUBDN #3",
+    "amount_owed": 3065.56,
+    "legal": "LOT 11 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800717",
+    "owner": "GOODNEY ROBERT H NORTHVIEW",
+    "amount_owed": 2299.33,
+    "legal": "LOT 55 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800773",
+    "owner": "CAREY BLAINE BACHTEL",
+    "amount_owed": 1029.27,
+    "legal": "LOT 4 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800840",
+    "owner": "TRNR INVESTMENTS LLC WPP",
+    "amount_owed": 1543.53,
+    "legal": "LOT 11 N E OF EXCHANGE KASCH LOT 32 TRIA NW",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800853",
+    "owner": "FU YECHUN IDADALE",
+    "amount_owed": 57.03,
+    "legal": "LOT 111 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800968",
+    "owner": "GASTON NATALIA GUERRERO RAMIREZ PLEASANT VIEW",
+    "amount_owed": 115.84,
+    "legal": "LOT 21ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6800985",
+    "owner": "PARKS JACQUELINE M WESTWOOD",
+    "amount_owed": 44.46,
+    "legal": "LOT 118 N 49FT ANDREW ST MAXEN DR",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801098",
+    "owner": "CHANAPRASOP SOE T COBURN",
+    "amount_owed": 2479.18,
+    "legal": "LOTS 281 S 40FT 282 N 10FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801099",
+    "owner": "LANCE JACOB M BROOKSHILTZ",
+    "amount_owed": 2683.86,
+    "legal": "LOT 7 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801143",
+    "owner": "HAYES MICHAEL J SV-VIEW PK",
+    "amount_owed": 1660.28,
+    "legal": "LOT 31 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801188",
+    "owner": "BARAKURIOH LLC SV-THORNTON HTS",
+    "amount_owed": 1075.28,
+    "legal": "LOT 180",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801255",
+    "owner": "MARA PAUL",
+    "amount_owed": 92.46,
+    "legal": "TR 2 LOT 2 W OF LOT 205 PORT HTS HILLCREST .180A",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801263",
+    "owner": "FREEDOM NEO PROPERTIES LLC NESMITH LK HTS #2",
+    "amount_owed": 30.92,
+    "legal": "LOT 245 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801272",
+    "owner": "WATSON RUSTY L DYE & ALLEN",
+    "amount_owed": 1420.79,
+    "legal": "LOT 198 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801327",
+    "owner": "LOWERY JAMES W LOWERY DALLEN E B E MKT AC",
+    "amount_owed": 207.54,
+    "legal": "LOT 901 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801375",
+    "owner": "SLAYTON HARVEY WPP",
+    "amount_owed": 311.01,
+    "legal": "LOT 18 SUB 14 GEM",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801429",
+    "owner": "GOMEZ ANA LOOKOUT HTS",
+    "amount_owed": 177.42,
+    "legal": "LOT 182 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801524",
+    "owner": "TWIN MONG BEE RA MAT SUNCREST",
+    "amount_owed": 2754.25,
+    "legal": "LOT 27 & 28 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801708",
+    "owner": "LOWDEN LEON D JR TRUSTEE KENMORE",
+    "amount_owed": 1032.2,
+    "legal": "LOT 890 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801737",
+    "owner": "DEBO PROPERTIES LP PONDVIEW",
+    "amount_owed": 2211.49,
+    "legal": "LOT 2 ALL & LOT 1 PT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801746",
+    "owner": "SCOTT DEIRDRE EMMONS ARL #1",
+    "amount_owed": 629.73,
+    "legal": "LOT 71ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801805",
+    "owner": "MACKEN JULIA A TRUSTEE HILLCREST PK SUBDN",
+    "amount_owed": 2602.84,
+    "legal": "LOT 55 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801890",
+    "owner": "EHZ LLC P T MC COURT",
+    "amount_owed": 1166.28,
+    "legal": "LOT 473ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6801933",
+    "owner": "ROBINSON BIANCA N R STEINER",
+    "amount_owed": 936.11,
+    "legal": "LOTS 167W 37.53FT 168 W 37.53FT OF S 28.54FTLANE ST",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802014",
+    "owner": "LEE HENRY LEE BARBARA E & E SHER",
+    "amount_owed": 204.22,
+    "legal": "LOT 121 E55FT HOWE ST",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802023",
+    "owner": "MCLAUGHLIN TIMOTHY SV-SUNCREST",
+    "amount_owed": 21.39,
+    "legal": "LOTS 80 N 4FT 81 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802057",
+    "owner": "THOMAS ROMEO MAPLE GR",
+    "amount_owed": 129.41,
+    "legal": "LOTS 36 & 37 E 39.25FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802059",
+    "owner": "THOMAS ROMEO MAPLE GR",
+    "amount_owed": 153.01,
+    "legal": "LOT 13 W 72.37FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802089",
+    "owner": "MUHAMMAD STEPHEN H FAIRLAWN ELMS",
+    "amount_owed": 488.65,
+    "legal": "LOT 13 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802314",
+    "owner": "COGDEILL MATTHEW PRESTON HTS",
+    "amount_owed": 1718.48,
+    "legal": "LOTS 277 S 5FT 278 N 35FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802376",
+    "owner": "CAUDILL JEREMY TRUSTEE",
+    "amount_owed": 691.37,
+    "legal": "TR 5 LOT 6 N OF TALLMADGE AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802377",
+    "owner": "CAUDILL JEREMY TRUSTEE",
+    "amount_owed": 3697.32,
+    "legal": "TR 5 LOT 6 N OF TALLMADGE AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802419",
+    "owner": "REDFLAT FAMILY LLC FAIRLAWN HTS",
+    "amount_owed": 3898.3,
+    "legal": "SEC E LOT 32 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802531",
+    "owner": "LEONARDI TAMI J THE SE",
+    "amount_owed": 38.24,
+    "legal": "COND ADDITION TO WILLIAM T SAWYER'S COLLINWOOD ALLOTMENT LOTS 367-368 ALL PB 7 PG 68",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802690",
+    "owner": "BOYD KAREN M PARKVIEW",
+    "amount_owed": 27.17,
+    "legal": "LOT 35 TRIAW MARKET ST",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802691",
+    "owner": "BOYD HAROLD BOYD REATA PARKVIEW",
+    "amount_owed": 722.06,
+    "legal": "LOTS 35 SE 6FT 36 ALL HARCOURT DR W MARKET ST",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6802934",
+    "owner": "YOUNG CRAIG D EASTON",
+    "amount_owed": 31.79,
+    "legal": "LOT 8 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803027",
+    "owner": "LEWIS VELMA A H MALL",
+    "amount_owed": 1117.83,
+    "legal": "LOT 22 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803174",
+    "owner": "HORVATH JOSEPH",
+    "amount_owed": 101.93,
+    "legal": "TR 10 LOT 17 W OF N O P AND L 96.86FT ON R OF W BASSWOOD",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803195",
+    "owner": "LOLLIS AH JIA J H P",
+    "amount_owed": 1928.96,
+    "legal": "LOT 152 ALL LESSS 40FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803325",
+    "owner": "GRAVES CLIFFORD A GRAVES SHERRI L HARTFORD",
+    "amount_owed": 119.88,
+    "legal": "SUB LOT 15 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803339",
+    "owner": "ULMER LIEUTENANT STEELE SHIRLENE HILL SEWER PIPE #2 RE",
+    "amount_owed": 1399.47,
+    "legal": "LOT 20 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803355",
+    "owner": "GAURIS GRIGORE JORDY CORNEL THE HOME ALLT",
+    "amount_owed": 9.04,
+    "legal": "LOT 53 E 20 FT PB 17 PG 9",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803356",
+    "owner": "GARVIS GRIGORE JORDY CORNEL HOME",
+    "amount_owed": 51.1,
+    "legal": "LOT 55 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803357",
+    "owner": "GARVIS GRIGORE JORDY CORNEL HOME",
+    "amount_owed": 12.81,
+    "legal": "LOT 54 ALL TYRON AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803397",
+    "owner": "WANAR SHAFA",
+    "amount_owed": 1370.49,
+    "legal": "TR 6 LOTS 96 & 97 E OF DAYTON ST .880A",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803411",
+    "owner": "LIPKER HAROLD R VICTORY PK",
+    "amount_owed": 889.61,
+    "legal": "LOT 494 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803521",
+    "owner": "RIPARIAN VPC OHIO SRF PORTFOLIO LLC",
+    "amount_owed": 417.73,
+    "legal": "TR 9 LOT 20 SUB 98 &99 M FALOR 37 FT N OF S 37 FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803528",
+    "owner": "TOLEDO 4 RESIDENTIAL CAPITAL ARL HTS",
+    "amount_owed": 2020.15,
+    "legal": "LOT 487 ALL WHITNEY AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803533",
+    "owner": "SKRZESIEWSKI VICKIE LYNN AKERS DELL",
+    "amount_owed": 209.2,
+    "legal": "LOT 304 ALL SPADE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803534",
+    "owner": "PESANTEZ LISA J I S MYERS",
+    "amount_owed": 92.73,
+    "legal": "LOT 210 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803549",
+    "owner": "SAKSITH KATE S & S",
+    "amount_owed": 1872.69,
+    "legal": "LOT 46 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803621",
+    "owner": "CATHELL LISA PRENTISS",
+    "amount_owed": 1883.69,
+    "legal": "LOT 68 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803626",
+    "owner": "THOMAS DAMITA SV-FIRESTONE PK",
+    "amount_owed": 1848.63,
+    "legal": "LOT 212 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803663",
+    "owner": "GRZESCHIK ALFRED J KENMORE",
+    "amount_owed": 96.43,
+    "legal": "LOT 326 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803769",
+    "owner": "HELMS JOEL A",
+    "amount_owed": 180.1,
+    "legal": "TR 1 S OF JOHNSTON ST .120A",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803780",
+    "owner": "LOFTIN DOROTHY SV-",
+    "amount_owed": 74.51,
+    "legal": "TR 5 LOTS 6 7 W OF CUYAHOGA ST .420A",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803788",
+    "owner": "BUYFORNOW LLC ARL HTS",
+    "amount_owed": 688.52,
+    "legal": "LOT 170 ALL ELBON",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6803942",
+    "owner": "EHZ LIMITED LLC ABEL ALLYN",
+    "amount_owed": 1389.01,
+    "legal": "LOT 26 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804014",
+    "owner": "TOJTAGG LLC KENMORE",
+    "amount_owed": 2110.76,
+    "legal": "LOT 492 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804020",
+    "owner": "STJ GROUP LLC H P",
+    "amount_owed": 1269.37,
+    "legal": "LOT 246 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804021",
+    "owner": "LONG DANNY B H P",
+    "amount_owed": 2106.81,
+    "legal": "LOTS 243 E 1/2 244 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804086",
+    "owner": "UNITED HOME BUYERS INC SPFD HTS",
+    "amount_owed": 172.78,
+    "legal": "BLK 12 LOT 72 ALL SIEBER AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804087",
+    "owner": "UNITED HOME BUYERS INC SPFD HTS",
+    "amount_owed": 1539.4,
+    "legal": "BLK 12 LOT 73 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804177",
+    "owner": "MORGAN JENNIFER SUM HTS",
+    "amount_owed": 983.03,
+    "legal": "LOT 373 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804197",
+    "owner": "HUNTER ILLA RUTH COLLINWOOD",
+    "amount_owed": 1080.35,
+    "legal": "LOT 174 72.50FT N OF S 150FTLESS W 10FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804272",
+    "owner": "F N CORP KLING",
+    "amount_owed": 1564.24,
+    "legal": "LOTS 1 & 2 S OF EX HART LOT 1 TRIA ME",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804273",
+    "owner": "F N CORP KLING",
+    "amount_owed": 215.61,
+    "legal": "LOTS 1 S E TRIA 2 S W CORN KLING & EXCHANGE ST",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804274",
+    "owner": "F N CORP HART & SUMNER",
+    "amount_owed": 1583.23,
+    "legal": "LOT 1 S",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804294",
+    "owner": "TABLER WAYNE BESTVIEW",
+    "amount_owed": 1944.71,
+    "legal": "LOTS 123 124 W 1/2",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804315",
+    "owner": "IVERSON QUINCY B WS-PERK HILL #2",
+    "amount_owed": 662.24,
+    "legal": "LOT 22 ALL LESS S 2FT",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804316",
+    "owner": "IVERSON QUINCY B WS-WPP",
+    "amount_owed": 8.59,
+    "legal": "LOT 14 N OF LOT 22 PERK HILL #2 .010A",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804369",
+    "owner": "NEOH REAL ESTATE LLC WPP",
+    "amount_owed": 970.41,
+    "legal": "LOT 13 SUB 7 MAPLE HURST LESS ST",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804393",
+    "owner": "RODABAUGH ROBIN PLAIN VIEW",
+    "amount_owed": 1527.75,
+    "legal": "LOT 58 ALL LESS NE CORNER",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804458",
+    "owner": "HECKERT LISA C TRUSTEE HART & SUMNER",
+    "amount_owed": 1176.87,
+    "legal": "LOT 83 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804536",
+    "owner": "DESTEFANO DEBORAH DESTEFANO NICHOLAS PARK",
+    "amount_owed": 2187.91,
+    "legal": "ALLOTMENT LOT 132 ALL AND PART LOTS 131 AND 133 PB 8 PG 16",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804542",
+    "owner": "GLENNY LORI L",
+    "amount_owed": 25.95,
+    "legal": "TR 13 LOT 3 W OF MIDDLEBURY AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804592",
+    "owner": "RODRIGEZ ISABEL SELZER",
+    "amount_owed": 276.04,
+    "legal": "LOT 6 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804601",
+    "owner": "BAYLESS TAMEKA N R STEINER",
+    "amount_owed": 116.41,
+    "legal": "LOTS 137 N 20FT 138 S 10 FT AUD#11272",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804611",
+    "owner": "JONES JANET LEE BROWN ST",
+    "amount_owed": 7.55,
+    "legal": "LOT 485 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804614",
+    "owner": "HOME PULSE LLC",
+    "amount_owed": 866.5,
+    "legal": "TR 13 LOT 3 N OF KENT CT .060A",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804771",
+    "owner": "WATERHOUSE ARIELLE QUAYLE DR PK #2 LOTS236 W 48FT 237 E 32 FT",
+    "amount_owed": 951.35,
+    "legal": "",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804841",
+    "owner": "SEBASTIANI GUY THE HOMESTEAD",
+    "amount_owed": 2375.08,
+    "legal": "ALLOTMENT MADE FOR NATION O MATHER LOTS 22-23 ALL .2324 AC PB 13 PG 25",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804899",
+    "owner": "OGURCHAK AMANDA C BROWN",
+    "amount_owed": 472.17,
+    "legal": "TR 7 LOT 11 SUB 19 .070A",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6804957",
+    "owner": "SANCHEZ DANIEL CHAPMAN",
+    "amount_owed": 3933.69,
+    "legal": "LOT 109 W 1/2",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6805005",
+    "owner": "BARAMUSI BILALI ABEDI LUBOBOLA GOOD RE",
+    "amount_owed": 27.6,
+    "legal": "LOT 121 ALL GREENWOOD AVE",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  },
+  {
+    "parcel_id": "6805006",
+    "owner": "BARAMUSI BILALI ABEDI LUBOBOLA GOOD RE",
+    "amount_owed": 219.82,
+    "legal": "LOT 122 ALL",
+    "source_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8085"
+  }
+]

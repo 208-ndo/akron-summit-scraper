@@ -1,10 +1,10 @@
 {
   "matched": 0,
-  "unmatched": 72,
-  "with_address": 0,
-  "with_mail_address": 0,
+  "unmatched": 140,
+  "with_address": 4,
+  "with_mail_address": 4,
   "match_methods": {
-    "unmatched": 72
+    "unmatched": 140
   },
   "sample_unmatched": [
     {
@@ -64,10 +64,6 @@
       "owner": "John Eric Chafe"
     },
     {
-      "doc_num": "CORPORATION 12",
-      "owner": "Freedom Mortgage Corporation"
-    },
-    {
       "doc_num": "KURTZ 12",
       "owner": "Jennifer A Kurtz"
     },
@@ -84,30 +80,34 @@
       "owner": "Nicholas P Haren"
     },
     {
-      "doc_num": "EVIC-0001",
-      "owner": "Unknown"
+      "doc_num": "CORPORATION 12",
+      "owner": "Freedom Mortgage Corporation"
     },
     {
-      "doc_num": "EVIC-0002",
-      "owner": "Unknown"
+      "doc_num": "2027 AT 10",
+      "owner": ""
     },
     {
-      "doc_num": "EVIC-0003",
-      "owner": "Unknown"
+      "doc_num": "2027 AT 10",
+      "owner": ""
     },
     {
-      "doc_num": "EVIC-0004",
-      "owner": "Unknown"
+      "doc_num": "2027 AT 10",
+      "owner": ""
     },
     {
-      "doc_num": "EVIC-0005",
-      "owner": "Unknown"
+      "doc_num": "2027 AT 10",
+      "owner": ""
     },
     {
-      "doc_num": "EVIC-0006",
-      "owner": "Unknown"
+      "doc_num": "2027 AT 10",
+      "owner": ""
+    },
+    {
+      "doc_num": "2027 AT 10",
+      "owner": ""
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-23T00:04:37.761083+00:00"
+  "generated_at": "2026-12-23T18:49:50.208338+00:00"
 }
