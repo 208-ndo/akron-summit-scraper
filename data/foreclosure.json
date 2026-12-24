@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T18:27:11.336189+00:00",
+  "fetched_at": "2026-12-24T23:56:32.825982+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "foreclosure",
   "description": "\u26a0\ufe0f Active foreclosure / lis pendens / sheriff sale filings",
@@ -45,9 +45,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
-        "sheriff_sale"
+        "sheriff_sale",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -190,9 +190,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
-        "sheriff_sale"
+        "sheriff_sale",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -324,9 +324,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
-        "sheriff_sale"
+        "sheriff_sale",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -459,8 +459,8 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "vacant_land",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -591,8 +591,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "vacant_land",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -725,8 +725,8 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "vacant_land",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -855,8 +855,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "vacant_land",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -985,8 +985,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "vacant_land",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -9351,8 +9351,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "vacant_land"
+        "vacant_land",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -9988,7 +9988,7 @@
       "phones": [],
       "phone_types": [],
       "emails": [],
-      "skip_trace_source": "",
+      "skip_trace_source": "Tracerfy",
       "traced_owner_name": "",
       "traced_owner": "",
       "traced_phones": [],
@@ -10006,8 +10006,8 @@
       "traced_mailing_city": "",
       "traced_mailing_state": "",
       "traced_mailing_zip": "",
-      "skip_trace_status": "",
-      "skip_trace_timestamp": "",
+      "skip_trace_status": "no_hit",
+      "skip_trace_timestamp": "2026-12-24T18:27:14.222057Z",
       "has_phone": false,
       "has_email": false,
       "assessed_value": null,
@@ -10466,7 +10466,7 @@
       "phones": [],
       "phone_types": [],
       "emails": [],
-      "skip_trace_source": "",
+      "skip_trace_source": "Tracerfy",
       "traced_owner_name": "",
       "traced_owner": "",
       "traced_phones": [],
@@ -10484,8 +10484,8 @@
       "traced_mailing_city": "",
       "traced_mailing_state": "",
       "traced_mailing_zip": "",
-      "skip_trace_status": "",
-      "skip_trace_timestamp": "",
+      "skip_trace_status": "no_hit",
+      "skip_trace_timestamp": "2026-12-24T18:27:14.222515Z",
       "has_phone": false,
       "has_email": false,
       "assessed_value": null,

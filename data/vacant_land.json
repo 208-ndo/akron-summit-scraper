@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T18:27:12.426181+00:00",
+  "fetched_at": "2026-12-24T23:56:33.892432+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "vacant_land",
   "description": "\ud83c\udf3f Distressed vacant infill lots \u22642ac \u2014 tax delinquent or in foreclosure",
@@ -45,8 +45,8 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "vacant_land",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -179,8 +179,8 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "vacant_land",
+        "tax_delinquent",
         "foreclosure"
       ],
       "distress_count": 3,
@@ -310,9 +310,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
+        "foreclosure",
         "vacant_land",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -436,9 +436,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
+        "foreclosure",
         "vacant_land",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -561,9 +561,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
+        "foreclosure",
         "vacant_land",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -686,9 +686,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
+        "foreclosure",
         "vacant_land",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -811,9 +811,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
+        "foreclosure",
         "vacant_land",
-        "foreclosure"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
