@@ -1,12 +1,16 @@
 {
   "matched": 0,
-  "unmatched": 140,
+  "unmatched": 138,
   "with_address": 4,
   "with_mail_address": 4,
   "match_methods": {
-    "unmatched": 140
+    "unmatched": 138
   },
   "sample_unmatched": [
+    {
+      "doc_num": "DAERR 12",
+      "owner": "Jennifer L Daerr"
+    },
     {
       "doc_num": "SCHILDHOUSE 12",
       "owner": "Mark Schildhouse"
@@ -102,12 +106,8 @@
     {
       "doc_num": "2027 AT 10",
       "owner": ""
-    },
-    {
-      "doc_num": "2027 AT 10",
-      "owner": ""
     }
   ],
   "sample_no_property_match": [],
-  "generated_at": "2026-12-23T18:49:50.208338+00:00"
+  "generated_at": "2026-12-24T00:04:03.760933+00:00"
 }

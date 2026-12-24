@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T18:49:46.645974+00:00",
+  "fetched_at": "2026-12-24T00:04:00.215675+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "vacant_land",
   "description": "\ud83c\udf3f Distressed vacant infill lots \u22642ac \u2014 tax delinquent or in foreclosure",
@@ -45,9 +45,9 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
+        "vacant_land",
         "tax_delinquent",
-        "vacant_land"
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -179,9 +179,9 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
+        "vacant_land",
         "tax_delinquent",
-        "vacant_land"
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -276,7 +276,7 @@
     {
       "doc_num": "VACLAND-5103109",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -310,9 +310,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -361,8 +361,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -402,7 +402,7 @@
     {
       "doc_num": "VACLAND-5401499",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -436,9 +436,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -487,8 +487,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -528,7 +528,7 @@
     {
       "doc_num": "VACLAND-5103639",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -561,9 +561,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -612,8 +612,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -653,7 +653,7 @@
     {
       "doc_num": "VACLAND-5104226",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -686,9 +686,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -737,8 +737,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -778,7 +778,7 @@
     {
       "doc_num": "VACLAND-5402768",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -811,9 +811,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -862,8 +862,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -903,7 +903,7 @@
     {
       "doc_num": "VACLAND-0106396",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1026,7 +1026,7 @@
     {
       "doc_num": "VACLAND-0110364",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1149,7 +1149,7 @@
     {
       "doc_num": "VACLAND-0113973",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1272,7 +1272,7 @@
     {
       "doc_num": "VACLAND-0208155",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1395,7 +1395,7 @@
     {
       "doc_num": "VACLAND-1400190",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1518,7 +1518,7 @@
     {
       "doc_num": "VACLAND-1910580",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1550,8 +1550,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "cash_buyer",
-        "tax_delinquent"
+        "tax_delinquent",
+        "cash_buyer"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -1641,7 +1641,7 @@
     {
       "doc_num": "VACLAND-4100813",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1764,7 +1764,7 @@
     {
       "doc_num": "VACLAND-5400242",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -1887,7 +1887,7 @@
     {
       "doc_num": "VACLAND-6010047",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2010,7 +2010,7 @@
     {
       "doc_num": "VACLAND-6743987",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-04",
@@ -2094,7 +2094,7 @@
       "sheriff_sale_date": "2027-01-29",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -2135,7 +2135,7 @@
     {
       "doc_num": "VACLAND-0100919",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2254,7 +2254,7 @@
     {
       "doc_num": "VACLAND-0101233",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2373,7 +2373,7 @@
     {
       "doc_num": "VACLAND-0101661",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2492,7 +2492,7 @@
     {
       "doc_num": "VACLAND-0101724",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2611,7 +2611,7 @@
     {
       "doc_num": "VACLAND-0102279",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2730,7 +2730,7 @@
     {
       "doc_num": "VACLAND-0102718",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2849,7 +2849,7 @@
     {
       "doc_num": "VACLAND-0102720",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -2968,7 +2968,7 @@
     {
       "doc_num": "VACLAND-0102943",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3087,7 +3087,7 @@
     {
       "doc_num": "VACLAND-0103037",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3206,7 +3206,7 @@
     {
       "doc_num": "VACLAND-0103039",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3325,7 +3325,7 @@
     {
       "doc_num": "VACLAND-0103040",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3444,7 +3444,7 @@
     {
       "doc_num": "VACLAND-0103643",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3563,7 +3563,7 @@
     {
       "doc_num": "VACLAND-0104467",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3682,7 +3682,7 @@
     {
       "doc_num": "VACLAND-0105227",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3801,7 +3801,7 @@
     {
       "doc_num": "VACLAND-0105969",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -3920,7 +3920,7 @@
     {
       "doc_num": "VACLAND-0106062",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4039,7 +4039,7 @@
     {
       "doc_num": "VACLAND-0107402",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4158,7 +4158,7 @@
     {
       "doc_num": "VACLAND-0107414",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4277,7 +4277,7 @@
     {
       "doc_num": "VACLAND-0107415",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4396,7 +4396,7 @@
     {
       "doc_num": "VACLAND-0107416",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4515,7 +4515,7 @@
     {
       "doc_num": "VACLAND-0107907",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4634,7 +4634,7 @@
     {
       "doc_num": "VACLAND-0108985",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4753,7 +4753,7 @@
     {
       "doc_num": "VACLAND-0109356",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4872,7 +4872,7 @@
     {
       "doc_num": "VACLAND-0109864",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -4991,7 +4991,7 @@
     {
       "doc_num": "VACLAND-0109865",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5110,7 +5110,7 @@
     {
       "doc_num": "VACLAND-0109866",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5229,7 +5229,7 @@
     {
       "doc_num": "VACLAND-0109867",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5348,7 +5348,7 @@
     {
       "doc_num": "VACLAND-0110602",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5467,7 +5467,7 @@
     {
       "doc_num": "VACLAND-0111343",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5586,7 +5586,7 @@
     {
       "doc_num": "VACLAND-0111757",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5705,7 +5705,7 @@
     {
       "doc_num": "VACLAND-0112367",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5824,7 +5824,7 @@
     {
       "doc_num": "VACLAND-0112368",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -5943,7 +5943,7 @@
     {
       "doc_num": "VACLAND-0112654",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6062,7 +6062,7 @@
     {
       "doc_num": "VACLAND-0114223",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6181,7 +6181,7 @@
     {
       "doc_num": "VACLAND-0114521",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6300,7 +6300,7 @@
     {
       "doc_num": "VACLAND-0114872",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6419,7 +6419,7 @@
     {
       "doc_num": "VACLAND-0115829",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6538,7 +6538,7 @@
     {
       "doc_num": "VACLAND-0116498",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6657,7 +6657,7 @@
     {
       "doc_num": "VACLAND-0200050",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6776,7 +6776,7 @@
     {
       "doc_num": "VACLAND-0200394",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -6895,7 +6895,7 @@
     {
       "doc_num": "VACLAND-0200603",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7014,7 +7014,7 @@
     {
       "doc_num": "VACLAND-0200848",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7133,7 +7133,7 @@
     {
       "doc_num": "VACLAND-0201445",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7252,7 +7252,7 @@
     {
       "doc_num": "VACLAND-0201447",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7371,7 +7371,7 @@
     {
       "doc_num": "VACLAND-0202590",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7490,7 +7490,7 @@
     {
       "doc_num": "VACLAND-0203485",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7609,7 +7609,7 @@
     {
       "doc_num": "VACLAND-0203538",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7728,7 +7728,7 @@
     {
       "doc_num": "VACLAND-0204943",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7847,7 +7847,7 @@
     {
       "doc_num": "VACLAND-0204945",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -7966,7 +7966,7 @@
     {
       "doc_num": "VACLAND-0204946",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8085,7 +8085,7 @@
     {
       "doc_num": "VACLAND-0204947",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8204,7 +8204,7 @@
     {
       "doc_num": "VACLAND-0205085",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8323,7 +8323,7 @@
     {
       "doc_num": "VACLAND-0205933",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8442,7 +8442,7 @@
     {
       "doc_num": "VACLAND-0206701",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8561,7 +8561,7 @@
     {
       "doc_num": "VACLAND-0206703",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8680,7 +8680,7 @@
     {
       "doc_num": "VACLAND-0206710",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8799,7 +8799,7 @@
     {
       "doc_num": "VACLAND-0208157",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -8918,7 +8918,7 @@
     {
       "doc_num": "VACLAND-0210924",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9037,7 +9037,7 @@
     {
       "doc_num": "VACLAND-0211395",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9156,7 +9156,7 @@
     {
       "doc_num": "VACLAND-0211551",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9275,7 +9275,7 @@
     {
       "doc_num": "VACLAND-0211889",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9394,7 +9394,7 @@
     {
       "doc_num": "VACLAND-0212756",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9513,7 +9513,7 @@
     {
       "doc_num": "VACLAND-0214728",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9632,7 +9632,7 @@
     {
       "doc_num": "VACLAND-0216249",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9751,7 +9751,7 @@
     {
       "doc_num": "VACLAND-0217994",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9870,7 +9870,7 @@
     {
       "doc_num": "VACLAND-0218616",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -9989,7 +9989,7 @@
     {
       "doc_num": "VACLAND-0220137",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10108,7 +10108,7 @@
     {
       "doc_num": "VACLAND-0403332",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10227,7 +10227,7 @@
     {
       "doc_num": "VACLAND-0900364",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10346,7 +10346,7 @@
     {
       "doc_num": "VACLAND-0901973",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10465,7 +10465,7 @@
     {
       "doc_num": "VACLAND-0902323",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10584,7 +10584,7 @@
     {
       "doc_num": "VACLAND-0904184",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10703,7 +10703,7 @@
     {
       "doc_num": "VACLAND-0904561",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10822,7 +10822,7 @@
     {
       "doc_num": "VACLAND-0904562",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -10941,7 +10941,7 @@
     {
       "doc_num": "VACLAND-0904563",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11060,7 +11060,7 @@
     {
       "doc_num": "VACLAND-0904564",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11179,7 +11179,7 @@
     {
       "doc_num": "VACLAND-1100016",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11298,7 +11298,7 @@
     {
       "doc_num": "VACLAND-1100326",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11417,7 +11417,7 @@
     {
       "doc_num": "VACLAND-1300198",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11536,7 +11536,7 @@
     {
       "doc_num": "VACLAND-1500072",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11655,7 +11655,7 @@
     {
       "doc_num": "VACLAND-1501003",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11774,7 +11774,7 @@
     {
       "doc_num": "VACLAND-1501763",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11893,7 +11893,7 @@
     {
       "doc_num": "VACLAND-1501977",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12012,7 +12012,7 @@
     {
       "doc_num": "VACLAND-1502248",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12131,7 +12131,7 @@
     {
       "doc_num": "VACLAND-1502631",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12250,7 +12250,7 @@
     {
       "doc_num": "VACLAND-1503248",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12369,7 +12369,7 @@
     {
       "doc_num": "VACLAND-1503315",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12488,7 +12488,7 @@
     {
       "doc_num": "VACLAND-1503763",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12607,7 +12607,7 @@
     {
       "doc_num": "VACLAND-1503925",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12726,7 +12726,7 @@
     {
       "doc_num": "VACLAND-1506093",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12845,7 +12845,7 @@
     {
       "doc_num": "VACLAND-1507074",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12964,7 +12964,7 @@
     {
       "doc_num": "VACLAND-1507607",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13083,7 +13083,7 @@
     {
       "doc_num": "VACLAND-1507608",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13202,7 +13202,7 @@
     {
       "doc_num": "VACLAND-1507610",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13321,7 +13321,7 @@
     {
       "doc_num": "VACLAND-1507630",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13440,7 +13440,7 @@
     {
       "doc_num": "VACLAND-1508159",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13559,7 +13559,7 @@
     {
       "doc_num": "VACLAND-1900078",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13678,7 +13678,7 @@
     {
       "doc_num": "VACLAND-1900138",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13797,7 +13797,7 @@
     {
       "doc_num": "VACLAND-1900140",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -13916,7 +13916,7 @@
     {
       "doc_num": "VACLAND-1900141",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14035,7 +14035,7 @@
     {
       "doc_num": "VACLAND-1900204",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14154,7 +14154,7 @@
     {
       "doc_num": "VACLAND-1900206",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14273,7 +14273,7 @@
     {
       "doc_num": "VACLAND-1900634",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14392,7 +14392,7 @@
     {
       "doc_num": "VACLAND-1900748",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14511,7 +14511,7 @@
     {
       "doc_num": "VACLAND-1900749",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14630,7 +14630,7 @@
     {
       "doc_num": "VACLAND-1900750",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14749,7 +14749,7 @@
     {
       "doc_num": "VACLAND-1900752",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14868,7 +14868,7 @@
     {
       "doc_num": "VACLAND-1900753",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -14987,7 +14987,7 @@
     {
       "doc_num": "VACLAND-1901420",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15106,7 +15106,7 @@
     {
       "doc_num": "VACLAND-1901583",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15225,7 +15225,7 @@
     {
       "doc_num": "VACLAND-1903001",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15344,7 +15344,7 @@
     {
       "doc_num": "VACLAND-1904066",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15463,7 +15463,7 @@
     {
       "doc_num": "VACLAND-1904667",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15582,7 +15582,7 @@
     {
       "doc_num": "VACLAND-1905242",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15701,7 +15701,7 @@
     {
       "doc_num": "VACLAND-1905629",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15820,7 +15820,7 @@
     {
       "doc_num": "VACLAND-1905630",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -15939,7 +15939,7 @@
     {
       "doc_num": "VACLAND-1906650",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16058,7 +16058,7 @@
     {
       "doc_num": "VACLAND-1908090",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16177,7 +16177,7 @@
     {
       "doc_num": "VACLAND-1908094",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16296,7 +16296,7 @@
     {
       "doc_num": "VACLAND-1909529",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16415,7 +16415,7 @@
     {
       "doc_num": "VACLAND-1909803",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16534,7 +16534,7 @@
     {
       "doc_num": "VACLAND-1909924",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16653,7 +16653,7 @@
     {
       "doc_num": "VACLAND-1910280",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16772,7 +16772,7 @@
     {
       "doc_num": "VACLAND-1910610",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -16891,7 +16891,7 @@
     {
       "doc_num": "VACLAND-1910611",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17010,7 +17010,7 @@
     {
       "doc_num": "VACLAND-1910612",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17129,7 +17129,7 @@
     {
       "doc_num": "VACLAND-1910613",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17248,7 +17248,7 @@
     {
       "doc_num": "VACLAND-2000031",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17367,7 +17367,7 @@
     {
       "doc_num": "VACLAND-2000032",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17486,7 +17486,7 @@
     {
       "doc_num": "VACLAND-2301916",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17605,7 +17605,7 @@
     {
       "doc_num": "VACLAND-2302145",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17724,7 +17724,7 @@
     {
       "doc_num": "VACLAND-2302516",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17843,7 +17843,7 @@
     {
       "doc_num": "VACLAND-2302716",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -17962,7 +17962,7 @@
     {
       "doc_num": "VACLAND-2302866",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18081,7 +18081,7 @@
     {
       "doc_num": "VACLAND-2303219",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18200,7 +18200,7 @@
     {
       "doc_num": "VACLAND-2304671",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18319,7 +18319,7 @@
     {
       "doc_num": "VACLAND-2305702",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18438,7 +18438,7 @@
     {
       "doc_num": "VACLAND-2501490",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18557,7 +18557,7 @@
     {
       "doc_num": "VACLAND-2600105",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18676,7 +18676,7 @@
     {
       "doc_num": "VACLAND-2601280",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18795,7 +18795,7 @@
     {
       "doc_num": "VACLAND-2601508",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -18914,7 +18914,7 @@
     {
       "doc_num": "VACLAND-2601511",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19033,7 +19033,7 @@
     {
       "doc_num": "VACLAND-2700166",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19152,7 +19152,7 @@
     {
       "doc_num": "VACLAND-2700233",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19271,7 +19271,7 @@
     {
       "doc_num": "VACLAND-2700239",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19390,7 +19390,7 @@
     {
       "doc_num": "VACLAND-2700294",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19509,7 +19509,7 @@
     {
       "doc_num": "VACLAND-2700386",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19628,7 +19628,7 @@
     {
       "doc_num": "VACLAND-2701137",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19747,7 +19747,7 @@
     {
       "doc_num": "VACLAND-2701178",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19866,7 +19866,7 @@
     {
       "doc_num": "VACLAND-2701194",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -19985,7 +19985,7 @@
     {
       "doc_num": "VACLAND-2701195",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20104,7 +20104,7 @@
     {
       "doc_num": "VACLAND-2701196",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20223,7 +20223,7 @@
     {
       "doc_num": "VACLAND-2701277",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20342,7 +20342,7 @@
     {
       "doc_num": "VACLAND-2800183",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20461,7 +20461,7 @@
     {
       "doc_num": "VACLAND-2801073",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20580,7 +20580,7 @@
     {
       "doc_num": "VACLAND-2802453",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20699,7 +20699,7 @@
     {
       "doc_num": "VACLAND-2802455",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20818,7 +20818,7 @@
     {
       "doc_num": "VACLAND-2802470",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -20937,7 +20937,7 @@
     {
       "doc_num": "VACLAND-2802782",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21056,7 +21056,7 @@
     {
       "doc_num": "VACLAND-2802828",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21175,7 +21175,7 @@
     {
       "doc_num": "VACLAND-2804173",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21294,7 +21294,7 @@
     {
       "doc_num": "VACLAND-2804331",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21413,7 +21413,7 @@
     {
       "doc_num": "VACLAND-2805300",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21532,7 +21532,7 @@
     {
       "doc_num": "VACLAND-2806369",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21651,7 +21651,7 @@
     {
       "doc_num": "VACLAND-2807261",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21770,7 +21770,7 @@
     {
       "doc_num": "VACLAND-2808032",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -21889,7 +21889,7 @@
     {
       "doc_num": "VACLAND-2809624",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22008,7 +22008,7 @@
     {
       "doc_num": "VACLAND-2814878",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22127,7 +22127,7 @@
     {
       "doc_num": "VACLAND-2815126",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22246,7 +22246,7 @@
     {
       "doc_num": "VACLAND-2815614",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22365,7 +22365,7 @@
     {
       "doc_num": "VACLAND-2816420",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22484,7 +22484,7 @@
     {
       "doc_num": "VACLAND-2816511",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22603,7 +22603,7 @@
     {
       "doc_num": "VACLAND-2816840",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22722,7 +22722,7 @@
     {
       "doc_num": "VACLAND-2817271",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22841,7 +22841,7 @@
     {
       "doc_num": "VACLAND-3009611",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -22960,7 +22960,7 @@
     {
       "doc_num": "VACLAND-3009865",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23079,7 +23079,7 @@
     {
       "doc_num": "VACLAND-3009866",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23198,7 +23198,7 @@
     {
       "doc_num": "VACLAND-3009867",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23317,7 +23317,7 @@
     {
       "doc_num": "VACLAND-3009868",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23436,7 +23436,7 @@
     {
       "doc_num": "VACLAND-3313341",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23555,7 +23555,7 @@
     {
       "doc_num": "VACLAND-3500359",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23674,7 +23674,7 @@
     {
       "doc_num": "VACLAND-3500889",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23793,7 +23793,7 @@
     {
       "doc_num": "VACLAND-3507205",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -23912,7 +23912,7 @@
     {
       "doc_num": "VACLAND-4000730",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24031,7 +24031,7 @@
     {
       "doc_num": "VACLAND-4001780",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24150,7 +24150,7 @@
     {
       "doc_num": "VACLAND-4002408",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24269,7 +24269,7 @@
     {
       "doc_num": "VACLAND-4100140",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24388,7 +24388,7 @@
     {
       "doc_num": "VACLAND-4100406",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24507,7 +24507,7 @@
     {
       "doc_num": "VACLAND-4100931",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24626,7 +24626,7 @@
     {
       "doc_num": "VACLAND-4100932",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24745,7 +24745,7 @@
     {
       "doc_num": "VACLAND-4100955",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24864,7 +24864,7 @@
     {
       "doc_num": "VACLAND-4101221",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -24983,7 +24983,7 @@
     {
       "doc_num": "VACLAND-4102546",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25102,7 +25102,7 @@
     {
       "doc_num": "VACLAND-4102598",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25221,7 +25221,7 @@
     {
       "doc_num": "VACLAND-4504636",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25340,7 +25340,7 @@
     {
       "doc_num": "VACLAND-4505027",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25459,7 +25459,7 @@
     {
       "doc_num": "VACLAND-4505028",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25578,7 +25578,7 @@
     {
       "doc_num": "VACLAND-4505349",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25697,7 +25697,7 @@
     {
       "doc_num": "VACLAND-4505662",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25816,7 +25816,7 @@
     {
       "doc_num": "VACLAND-4600774",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -25935,7 +25935,7 @@
     {
       "doc_num": "VACLAND-4601815",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26054,7 +26054,7 @@
     {
       "doc_num": "VACLAND-4602299",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26173,7 +26173,7 @@
     {
       "doc_num": "VACLAND-4602577",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26292,7 +26292,7 @@
     {
       "doc_num": "VACLAND-4603669",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26411,7 +26411,7 @@
     {
       "doc_num": "VACLAND-4603753",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26530,7 +26530,7 @@
     {
       "doc_num": "VACLAND-4603755",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26649,7 +26649,7 @@
     {
       "doc_num": "VACLAND-4603756",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26768,7 +26768,7 @@
     {
       "doc_num": "VACLAND-4605442",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -26887,7 +26887,7 @@
     {
       "doc_num": "VACLAND-4605742",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27006,7 +27006,7 @@
     {
       "doc_num": "VACLAND-4606268",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27125,7 +27125,7 @@
     {
       "doc_num": "VACLAND-4606284",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27244,7 +27244,7 @@
     {
       "doc_num": "VACLAND-4606407",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27363,7 +27363,7 @@
     {
       "doc_num": "VACLAND-4606471",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27482,7 +27482,7 @@
     {
       "doc_num": "VACLAND-4606484",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27601,7 +27601,7 @@
     {
       "doc_num": "VACLAND-4607080",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27720,7 +27720,7 @@
     {
       "doc_num": "VACLAND-4609557",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27839,7 +27839,7 @@
     {
       "doc_num": "VACLAND-4700004",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -27958,7 +27958,7 @@
     {
       "doc_num": "VACLAND-4800260",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28077,7 +28077,7 @@
     {
       "doc_num": "VACLAND-4801596",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28196,7 +28196,7 @@
     {
       "doc_num": "VACLAND-4802632",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28315,7 +28315,7 @@
     {
       "doc_num": "VACLAND-5001563",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28434,7 +28434,7 @@
     {
       "doc_num": "VACLAND-5100460",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28553,7 +28553,7 @@
     {
       "doc_num": "VACLAND-5100461",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28672,7 +28672,7 @@
     {
       "doc_num": "VACLAND-5100751",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28791,7 +28791,7 @@
     {
       "doc_num": "VACLAND-5100769",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -28910,7 +28910,7 @@
     {
       "doc_num": "VACLAND-5100942",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29029,7 +29029,7 @@
     {
       "doc_num": "VACLAND-5101524",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29148,7 +29148,7 @@
     {
       "doc_num": "VACLAND-5102249",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29267,7 +29267,7 @@
     {
       "doc_num": "VACLAND-5103077",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29386,7 +29386,7 @@
     {
       "doc_num": "VACLAND-5103770",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29505,7 +29505,7 @@
     {
       "doc_num": "VACLAND-5103874",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29624,7 +29624,7 @@
     {
       "doc_num": "VACLAND-5103986",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29743,7 +29743,7 @@
     {
       "doc_num": "VACLAND-5104671",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29862,7 +29862,7 @@
     {
       "doc_num": "VACLAND-5104840",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -29981,7 +29981,7 @@
     {
       "doc_num": "VACLAND-5105002",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30100,7 +30100,7 @@
     {
       "doc_num": "VACLAND-5105366",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30219,7 +30219,7 @@
     {
       "doc_num": "VACLAND-5105561",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30338,7 +30338,7 @@
     {
       "doc_num": "VACLAND-5106100",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30457,7 +30457,7 @@
     {
       "doc_num": "VACLAND-5106266",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30576,7 +30576,7 @@
     {
       "doc_num": "VACLAND-5107509",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30695,7 +30695,7 @@
     {
       "doc_num": "VACLAND-5107648",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30814,7 +30814,7 @@
     {
       "doc_num": "VACLAND-5107699",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -30933,7 +30933,7 @@
     {
       "doc_num": "VACLAND-5107706",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31052,7 +31052,7 @@
     {
       "doc_num": "VACLAND-5107772",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31171,7 +31171,7 @@
     {
       "doc_num": "VACLAND-5108258",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31290,7 +31290,7 @@
     {
       "doc_num": "VACLAND-5108840",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31409,7 +31409,7 @@
     {
       "doc_num": "VACLAND-5108847",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31528,7 +31528,7 @@
     {
       "doc_num": "VACLAND-5108886",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31647,7 +31647,7 @@
     {
       "doc_num": "VACLAND-5109403",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31766,7 +31766,7 @@
     {
       "doc_num": "VACLAND-5111099",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -31885,7 +31885,7 @@
     {
       "doc_num": "VACLAND-5400243",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32004,7 +32004,7 @@
     {
       "doc_num": "VACLAND-5400498",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32123,7 +32123,7 @@
     {
       "doc_num": "VACLAND-5400616",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32242,7 +32242,7 @@
     {
       "doc_num": "VACLAND-5400779",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32361,7 +32361,7 @@
     {
       "doc_num": "VACLAND-5400822",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32480,7 +32480,7 @@
     {
       "doc_num": "VACLAND-5400914",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32599,7 +32599,7 @@
     {
       "doc_num": "VACLAND-5401560",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32718,7 +32718,7 @@
     {
       "doc_num": "VACLAND-5402939",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32837,7 +32837,7 @@
     {
       "doc_num": "VACLAND-5403228",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -32956,7 +32956,7 @@
     {
       "doc_num": "VACLAND-5500266",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33075,7 +33075,7 @@
     {
       "doc_num": "VACLAND-5500593",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33194,7 +33194,7 @@
     {
       "doc_num": "VACLAND-5500934",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33313,7 +33313,7 @@
     {
       "doc_num": "VACLAND-5601112",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33432,7 +33432,7 @@
     {
       "doc_num": "VACLAND-5603545",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33551,7 +33551,7 @@
     {
       "doc_num": "VACLAND-5604382",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33670,7 +33670,7 @@
     {
       "doc_num": "VACLAND-5606520",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33789,7 +33789,7 @@
     {
       "doc_num": "VACLAND-5607051",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -33908,7 +33908,7 @@
     {
       "doc_num": "VACLAND-5609079",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34027,7 +34027,7 @@
     {
       "doc_num": "VACLAND-5619869",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34146,7 +34146,7 @@
     {
       "doc_num": "VACLAND-5800660",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34265,7 +34265,7 @@
     {
       "doc_num": "VACLAND-5800661",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34384,7 +34384,7 @@
     {
       "doc_num": "VACLAND-5800999",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34503,7 +34503,7 @@
     {
       "doc_num": "VACLAND-5801374",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34622,7 +34622,7 @@
     {
       "doc_num": "VACLAND-6000103",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34741,7 +34741,7 @@
     {
       "doc_num": "VACLAND-6000299",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34860,7 +34860,7 @@
     {
       "doc_num": "VACLAND-6001227",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -34979,7 +34979,7 @@
     {
       "doc_num": "VACLAND-6002184",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35098,7 +35098,7 @@
     {
       "doc_num": "VACLAND-6002638",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35217,7 +35217,7 @@
     {
       "doc_num": "VACLAND-6005790",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35336,7 +35336,7 @@
     {
       "doc_num": "VACLAND-6007276",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35455,7 +35455,7 @@
     {
       "doc_num": "VACLAND-6007596",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35574,7 +35574,7 @@
     {
       "doc_num": "VACLAND-6007605",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35693,7 +35693,7 @@
     {
       "doc_num": "VACLAND-6200406",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35812,7 +35812,7 @@
     {
       "doc_num": "VACLAND-6200407",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -35931,7 +35931,7 @@
     {
       "doc_num": "VACLAND-6200408",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36050,7 +36050,7 @@
     {
       "doc_num": "VACLAND-6200467",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36169,7 +36169,7 @@
     {
       "doc_num": "VACLAND-6200633",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36288,7 +36288,7 @@
     {
       "doc_num": "VACLAND-6200716",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36407,7 +36407,7 @@
     {
       "doc_num": "VACLAND-6200763",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36526,7 +36526,7 @@
     {
       "doc_num": "VACLAND-6201197",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36645,7 +36645,7 @@
     {
       "doc_num": "VACLAND-6205374",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36764,7 +36764,7 @@
     {
       "doc_num": "VACLAND-6205375",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -36883,7 +36883,7 @@
     {
       "doc_num": "VACLAND-6401060",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37002,7 +37002,7 @@
     {
       "doc_num": "VACLAND-6405937",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37121,7 +37121,7 @@
     {
       "doc_num": "VACLAND-6500179",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37240,7 +37240,7 @@
     {
       "doc_num": "VACLAND-6500351",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37359,7 +37359,7 @@
     {
       "doc_num": "VACLAND-6700407",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37478,7 +37478,7 @@
     {
       "doc_num": "VACLAND-6700740",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37597,7 +37597,7 @@
     {
       "doc_num": "VACLAND-6701987",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37716,7 +37716,7 @@
     {
       "doc_num": "VACLAND-6702520",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37835,7 +37835,7 @@
     {
       "doc_num": "VACLAND-6702521",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -37954,7 +37954,7 @@
     {
       "doc_num": "VACLAND-6702882",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38073,7 +38073,7 @@
     {
       "doc_num": "VACLAND-6702920",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38192,7 +38192,7 @@
     {
       "doc_num": "VACLAND-6703375",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38311,7 +38311,7 @@
     {
       "doc_num": "VACLAND-6703381",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38430,7 +38430,7 @@
     {
       "doc_num": "VACLAND-6703533",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38549,7 +38549,7 @@
     {
       "doc_num": "VACLAND-6703593",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38668,7 +38668,7 @@
     {
       "doc_num": "VACLAND-6703964",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38787,7 +38787,7 @@
     {
       "doc_num": "VACLAND-6704343",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -38906,7 +38906,7 @@
     {
       "doc_num": "VACLAND-6704976",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39025,7 +39025,7 @@
     {
       "doc_num": "VACLAND-6704979",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39144,7 +39144,7 @@
     {
       "doc_num": "VACLAND-6705047",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39263,7 +39263,7 @@
     {
       "doc_num": "VACLAND-6705827",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39382,7 +39382,7 @@
     {
       "doc_num": "VACLAND-6707201",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39501,7 +39501,7 @@
     {
       "doc_num": "VACLAND-6707654",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39620,7 +39620,7 @@
     {
       "doc_num": "VACLAND-6708307",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39739,7 +39739,7 @@
     {
       "doc_num": "VACLAND-6708539",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39858,7 +39858,7 @@
     {
       "doc_num": "VACLAND-6709647",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -39977,7 +39977,7 @@
     {
       "doc_num": "VACLAND-6709899",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40096,7 +40096,7 @@
     {
       "doc_num": "VACLAND-6710399",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40215,7 +40215,7 @@
     {
       "doc_num": "VACLAND-6710443",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40334,7 +40334,7 @@
     {
       "doc_num": "VACLAND-6710547",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40453,7 +40453,7 @@
     {
       "doc_num": "VACLAND-6711136",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40572,7 +40572,7 @@
     {
       "doc_num": "VACLAND-6711569",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40691,7 +40691,7 @@
     {
       "doc_num": "VACLAND-6711640",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40810,7 +40810,7 @@
     {
       "doc_num": "VACLAND-6711693",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -40929,7 +40929,7 @@
     {
       "doc_num": "VACLAND-6712034",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41048,7 +41048,7 @@
     {
       "doc_num": "VACLAND-6712060",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41167,7 +41167,7 @@
     {
       "doc_num": "VACLAND-6712183",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41286,7 +41286,7 @@
     {
       "doc_num": "VACLAND-6712367",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41405,7 +41405,7 @@
     {
       "doc_num": "VACLAND-6712596",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41524,7 +41524,7 @@
     {
       "doc_num": "VACLAND-6712879",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41643,7 +41643,7 @@
     {
       "doc_num": "VACLAND-6713045",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41762,7 +41762,7 @@
     {
       "doc_num": "VACLAND-6713046",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -41881,7 +41881,7 @@
     {
       "doc_num": "VACLAND-6713316",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42000,7 +42000,7 @@
     {
       "doc_num": "VACLAND-6714072",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42119,7 +42119,7 @@
     {
       "doc_num": "VACLAND-6714365",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42238,7 +42238,7 @@
     {
       "doc_num": "VACLAND-6714565",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42357,7 +42357,7 @@
     {
       "doc_num": "VACLAND-6714670",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42476,7 +42476,7 @@
     {
       "doc_num": "VACLAND-6714745",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42595,7 +42595,7 @@
     {
       "doc_num": "VACLAND-6714867",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42714,7 +42714,7 @@
     {
       "doc_num": "VACLAND-6714924",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42833,7 +42833,7 @@
     {
       "doc_num": "VACLAND-6715085",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -42952,7 +42952,7 @@
     {
       "doc_num": "VACLAND-6716196",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43071,7 +43071,7 @@
     {
       "doc_num": "VACLAND-6717600",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43190,7 +43190,7 @@
     {
       "doc_num": "VACLAND-6718420",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43309,7 +43309,7 @@
     {
       "doc_num": "VACLAND-6718421",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43428,7 +43428,7 @@
     {
       "doc_num": "VACLAND-6719553",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43547,7 +43547,7 @@
     {
       "doc_num": "VACLAND-6719743",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43666,7 +43666,7 @@
     {
       "doc_num": "VACLAND-6720760",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43785,7 +43785,7 @@
     {
       "doc_num": "VACLAND-6720976",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -43904,7 +43904,7 @@
     {
       "doc_num": "VACLAND-6721162",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44023,7 +44023,7 @@
     {
       "doc_num": "VACLAND-6721193",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44142,7 +44142,7 @@
     {
       "doc_num": "VACLAND-6721512",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44261,7 +44261,7 @@
     {
       "doc_num": "VACLAND-6721841",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44380,7 +44380,7 @@
     {
       "doc_num": "VACLAND-6721972",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44499,7 +44499,7 @@
     {
       "doc_num": "VACLAND-6722230",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44618,7 +44618,7 @@
     {
       "doc_num": "VACLAND-6722962",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44737,7 +44737,7 @@
     {
       "doc_num": "VACLAND-6722965",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44856,7 +44856,7 @@
     {
       "doc_num": "VACLAND-6723368",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -44975,7 +44975,7 @@
     {
       "doc_num": "VACLAND-6724231",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45094,7 +45094,7 @@
     {
       "doc_num": "VACLAND-6724635",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45213,7 +45213,7 @@
     {
       "doc_num": "VACLAND-6725415",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45332,7 +45332,7 @@
     {
       "doc_num": "VACLAND-6725671",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45451,7 +45451,7 @@
     {
       "doc_num": "VACLAND-6725674",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45570,7 +45570,7 @@
     {
       "doc_num": "VACLAND-6725868",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45689,7 +45689,7 @@
     {
       "doc_num": "VACLAND-6726460",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45808,7 +45808,7 @@
     {
       "doc_num": "VACLAND-6726631",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -45927,7 +45927,7 @@
     {
       "doc_num": "VACLAND-6727333",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46046,7 +46046,7 @@
     {
       "doc_num": "VACLAND-6728056",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46165,7 +46165,7 @@
     {
       "doc_num": "VACLAND-6728197",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46284,7 +46284,7 @@
     {
       "doc_num": "VACLAND-6728532",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46403,7 +46403,7 @@
     {
       "doc_num": "VACLAND-6728538",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46522,7 +46522,7 @@
     {
       "doc_num": "VACLAND-6728539",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46641,7 +46641,7 @@
     {
       "doc_num": "VACLAND-6728542",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46760,7 +46760,7 @@
     {
       "doc_num": "VACLAND-6728709",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46879,7 +46879,7 @@
     {
       "doc_num": "VACLAND-6728747",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -46998,7 +46998,7 @@
     {
       "doc_num": "VACLAND-6728977",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47117,7 +47117,7 @@
     {
       "doc_num": "VACLAND-6729184",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47236,7 +47236,7 @@
     {
       "doc_num": "VACLAND-6729687",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47355,7 +47355,7 @@
     {
       "doc_num": "VACLAND-6730773",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47474,7 +47474,7 @@
     {
       "doc_num": "VACLAND-6731301",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47593,7 +47593,7 @@
     {
       "doc_num": "VACLAND-6732086",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47712,7 +47712,7 @@
     {
       "doc_num": "VACLAND-6732135",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47831,7 +47831,7 @@
     {
       "doc_num": "VACLAND-6732390",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -47950,7 +47950,7 @@
     {
       "doc_num": "VACLAND-6732765",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48069,7 +48069,7 @@
     {
       "doc_num": "VACLAND-6732778",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48188,7 +48188,7 @@
     {
       "doc_num": "VACLAND-6732926",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48307,7 +48307,7 @@
     {
       "doc_num": "VACLAND-6733051",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48426,7 +48426,7 @@
     {
       "doc_num": "VACLAND-6733063",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48545,7 +48545,7 @@
     {
       "doc_num": "VACLAND-6733480",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48664,7 +48664,7 @@
     {
       "doc_num": "VACLAND-6733859",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48783,7 +48783,7 @@
     {
       "doc_num": "VACLAND-6734143",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -48902,7 +48902,7 @@
     {
       "doc_num": "VACLAND-6735103",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-06-11",
@@ -49021,7 +49021,7 @@
     {
       "doc_num": "VACLAND-6735549",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49140,7 +49140,7 @@
     {
       "doc_num": "VACLAND-6735656",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49259,7 +49259,7 @@
     {
       "doc_num": "VACLAND-6735893",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49378,7 +49378,7 @@
     {
       "doc_num": "VACLAND-6735919",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49497,7 +49497,7 @@
     {
       "doc_num": "VACLAND-6736331",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49616,7 +49616,7 @@
     {
       "doc_num": "VACLAND-6736664",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49735,7 +49735,7 @@
     {
       "doc_num": "VACLAND-6736900",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49854,7 +49854,7 @@
     {
       "doc_num": "VACLAND-6737035",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -49973,7 +49973,7 @@
     {
       "doc_num": "VACLAND-6737136",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50092,7 +50092,7 @@
     {
       "doc_num": "VACLAND-6737224",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50211,7 +50211,7 @@
     {
       "doc_num": "VACLAND-6737226",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50330,7 +50330,7 @@
     {
       "doc_num": "VACLAND-6737322",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50449,7 +50449,7 @@
     {
       "doc_num": "VACLAND-6737475",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50568,7 +50568,7 @@
     {
       "doc_num": "VACLAND-6737477",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50687,7 +50687,7 @@
     {
       "doc_num": "VACLAND-6738098",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50806,7 +50806,7 @@
     {
       "doc_num": "VACLAND-6738233",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -50925,7 +50925,7 @@
     {
       "doc_num": "VACLAND-6738842",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51044,7 +51044,7 @@
     {
       "doc_num": "VACLAND-6738990",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51163,7 +51163,7 @@
     {
       "doc_num": "VACLAND-6739246",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51282,7 +51282,7 @@
     {
       "doc_num": "VACLAND-6739348",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51401,7 +51401,7 @@
     {
       "doc_num": "VACLAND-6740183",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51520,7 +51520,7 @@
     {
       "doc_num": "VACLAND-6740418",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51639,7 +51639,7 @@
     {
       "doc_num": "VACLAND-6740453",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51758,7 +51758,7 @@
     {
       "doc_num": "VACLAND-6740554",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51877,7 +51877,7 @@
     {
       "doc_num": "VACLAND-6740668",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -51996,7 +51996,7 @@
     {
       "doc_num": "VACLAND-6740741",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52115,7 +52115,7 @@
     {
       "doc_num": "VACLAND-6740993",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52234,7 +52234,7 @@
     {
       "doc_num": "VACLAND-6741064",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52353,7 +52353,7 @@
     {
       "doc_num": "VACLAND-6741179",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52472,7 +52472,7 @@
     {
       "doc_num": "VACLAND-6741286",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52591,7 +52591,7 @@
     {
       "doc_num": "VACLAND-6741626",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52710,7 +52710,7 @@
     {
       "doc_num": "VACLAND-6741627",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52829,7 +52829,7 @@
     {
       "doc_num": "VACLAND-6800228",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -52948,7 +52948,7 @@
     {
       "doc_num": "VACLAND-6800583",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53067,7 +53067,7 @@
     {
       "doc_num": "VACLAND-6800655",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53186,7 +53186,7 @@
     {
       "doc_num": "VACLAND-6801255",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53305,7 +53305,7 @@
     {
       "doc_num": "VACLAND-6801375",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53424,7 +53424,7 @@
     {
       "doc_num": "VACLAND-6801429",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53543,7 +53543,7 @@
     {
       "doc_num": "VACLAND-6802014",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53662,7 +53662,7 @@
     {
       "doc_num": "VACLAND-6802057",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53781,7 +53781,7 @@
     {
       "doc_num": "VACLAND-6802059",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -53900,7 +53900,7 @@
     {
       "doc_num": "VACLAND-6802690",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54019,7 +54019,7 @@
     {
       "doc_num": "VACLAND-6802691",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54138,7 +54138,7 @@
     {
       "doc_num": "VACLAND-6803355",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54257,7 +54257,7 @@
     {
       "doc_num": "VACLAND-6803357",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54376,7 +54376,7 @@
     {
       "doc_num": "VACLAND-6804086",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54495,7 +54495,7 @@
     {
       "doc_num": "VACLAND-6804316",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54614,7 +54614,7 @@
     {
       "doc_num": "VACLAND-6804592",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54733,7 +54733,7 @@
     {
       "doc_num": "VACLAND-6804601",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54852,7 +54852,7 @@
     {
       "doc_num": "VACLAND-6805005",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -54971,7 +54971,7 @@
     {
       "doc_num": "VACLAND-6805185",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55090,7 +55090,7 @@
     {
       "doc_num": "VACLAND-6805463",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55209,7 +55209,7 @@
     {
       "doc_num": "VACLAND-6805550",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55328,7 +55328,7 @@
     {
       "doc_num": "VACLAND-6805848",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55447,7 +55447,7 @@
     {
       "doc_num": "VACLAND-6805988",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55566,7 +55566,7 @@
     {
       "doc_num": "VACLAND-6806095",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55685,7 +55685,7 @@
     {
       "doc_num": "VACLAND-6806173",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55804,7 +55804,7 @@
     {
       "doc_num": "VACLAND-6806174",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -55923,7 +55923,7 @@
     {
       "doc_num": "VACLAND-6807230",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56042,7 +56042,7 @@
     {
       "doc_num": "VACLAND-6808076",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56161,7 +56161,7 @@
     {
       "doc_num": "VACLAND-6808213",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56280,7 +56280,7 @@
     {
       "doc_num": "VACLAND-6810497",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56399,7 +56399,7 @@
     {
       "doc_num": "VACLAND-6810690",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56518,7 +56518,7 @@
     {
       "doc_num": "VACLAND-6810712",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56637,7 +56637,7 @@
     {
       "doc_num": "VACLAND-6811148",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56756,7 +56756,7 @@
     {
       "doc_num": "VACLAND-6811436",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56875,7 +56875,7 @@
     {
       "doc_num": "VACLAND-6812149",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -56994,7 +56994,7 @@
     {
       "doc_num": "VACLAND-6812531",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57113,7 +57113,7 @@
     {
       "doc_num": "VACLAND-6812608",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57232,7 +57232,7 @@
     {
       "doc_num": "VACLAND-6812939",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57351,7 +57351,7 @@
     {
       "doc_num": "VACLAND-6814133",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57470,7 +57470,7 @@
     {
       "doc_num": "VACLAND-6815914",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57589,7 +57589,7 @@
     {
       "doc_num": "VACLAND-6817071",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57708,7 +57708,7 @@
     {
       "doc_num": "VACLAND-6817119",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57827,7 +57827,7 @@
     {
       "doc_num": "VACLAND-6818087",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -57946,7 +57946,7 @@
     {
       "doc_num": "VACLAND-6818282",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58065,7 +58065,7 @@
     {
       "doc_num": "VACLAND-6818486",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58184,7 +58184,7 @@
     {
       "doc_num": "VACLAND-6818961",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58303,7 +58303,7 @@
     {
       "doc_num": "VACLAND-6819434",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58422,7 +58422,7 @@
     {
       "doc_num": "VACLAND-6819442",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58541,7 +58541,7 @@
     {
       "doc_num": "VACLAND-6820645",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58660,7 +58660,7 @@
     {
       "doc_num": "VACLAND-6820983",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58779,7 +58779,7 @@
     {
       "doc_num": "VACLAND-6822361",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -58898,7 +58898,7 @@
     {
       "doc_num": "VACLAND-6822429",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59017,7 +59017,7 @@
     {
       "doc_num": "VACLAND-6822707",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59136,7 +59136,7 @@
     {
       "doc_num": "VACLAND-6822872",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59255,7 +59255,7 @@
     {
       "doc_num": "VACLAND-6822914",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59374,7 +59374,7 @@
     {
       "doc_num": "VACLAND-6823111",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59493,7 +59493,7 @@
     {
       "doc_num": "VACLAND-6823154",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59612,7 +59612,7 @@
     {
       "doc_num": "VACLAND-6823557",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59731,7 +59731,7 @@
     {
       "doc_num": "VACLAND-6823787",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59850,7 +59850,7 @@
     {
       "doc_num": "VACLAND-6824527",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -59969,7 +59969,7 @@
     {
       "doc_num": "VACLAND-6824684",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60088,7 +60088,7 @@
     {
       "doc_num": "VACLAND-6825235",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60207,7 +60207,7 @@
     {
       "doc_num": "VACLAND-6825590",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60326,7 +60326,7 @@
     {
       "doc_num": "VACLAND-6825885",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60445,7 +60445,7 @@
     {
       "doc_num": "VACLAND-6826411",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60564,7 +60564,7 @@
     {
       "doc_num": "VACLAND-6826470",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60683,7 +60683,7 @@
     {
       "doc_num": "VACLAND-6827661",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60802,7 +60802,7 @@
     {
       "doc_num": "VACLAND-6827685",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -60921,7 +60921,7 @@
     {
       "doc_num": "VACLAND-6827762",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61040,7 +61040,7 @@
     {
       "doc_num": "VACLAND-6828891",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61159,7 +61159,7 @@
     {
       "doc_num": "VACLAND-6828977",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61278,7 +61278,7 @@
     {
       "doc_num": "VACLAND-6828978",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61397,7 +61397,7 @@
     {
       "doc_num": "VACLAND-6828990",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61516,7 +61516,7 @@
     {
       "doc_num": "VACLAND-6829131",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61635,7 +61635,7 @@
     {
       "doc_num": "VACLAND-6829505",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61754,7 +61754,7 @@
     {
       "doc_num": "VACLAND-6829509",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61873,7 +61873,7 @@
     {
       "doc_num": "VACLAND-6829510",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -61992,7 +61992,7 @@
     {
       "doc_num": "VACLAND-6829514",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62111,7 +62111,7 @@
     {
       "doc_num": "VACLAND-6829548",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62230,7 +62230,7 @@
     {
       "doc_num": "VACLAND-6829814",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62349,7 +62349,7 @@
     {
       "doc_num": "VACLAND-6829820",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62468,7 +62468,7 @@
     {
       "doc_num": "VACLAND-6829948",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62587,7 +62587,7 @@
     {
       "doc_num": "VACLAND-6830830",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62706,7 +62706,7 @@
     {
       "doc_num": "VACLAND-6830957",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62825,7 +62825,7 @@
     {
       "doc_num": "VACLAND-6831441",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -62944,7 +62944,7 @@
     {
       "doc_num": "VACLAND-6831971",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63063,7 +63063,7 @@
     {
       "doc_num": "VACLAND-6832148",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63182,7 +63182,7 @@
     {
       "doc_num": "VACLAND-6832560",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63301,7 +63301,7 @@
     {
       "doc_num": "VACLAND-6832702",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63420,7 +63420,7 @@
     {
       "doc_num": "VACLAND-6833001",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63539,7 +63539,7 @@
     {
       "doc_num": "VACLAND-6833445",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63658,7 +63658,7 @@
     {
       "doc_num": "VACLAND-6834324",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63777,7 +63777,7 @@
     {
       "doc_num": "VACLAND-6834408",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -63896,7 +63896,7 @@
     {
       "doc_num": "VACLAND-6835171",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64015,7 +64015,7 @@
     {
       "doc_num": "VACLAND-6835258",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64134,7 +64134,7 @@
     {
       "doc_num": "VACLAND-6835516",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64253,7 +64253,7 @@
     {
       "doc_num": "VACLAND-6835741",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64372,7 +64372,7 @@
     {
       "doc_num": "VACLAND-6835815",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64491,7 +64491,7 @@
     {
       "doc_num": "VACLAND-6836177",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64610,7 +64610,7 @@
     {
       "doc_num": "VACLAND-6838407",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64729,7 +64729,7 @@
     {
       "doc_num": "VACLAND-6838558",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64848,7 +64848,7 @@
     {
       "doc_num": "VACLAND-6838858",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -64967,7 +64967,7 @@
     {
       "doc_num": "VACLAND-6839213",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -65086,7 +65086,7 @@
     {
       "doc_num": "VACLAND-7200475",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -65205,7 +65205,7 @@
     {
       "doc_num": "VACLAND-7400089",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",

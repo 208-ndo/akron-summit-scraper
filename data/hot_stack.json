@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T18:49:44.150152+00:00",
+  "fetched_at": "2026-12-24T00:03:57.684593+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "hot_stack",
   "description": "\ud83d\udd25 2+ distress signals \u2014 highest priority",
@@ -45,9 +45,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -190,9 +190,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -324,9 +324,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -459,8 +459,8 @@
       "with_address": 1,
       "distress_sources": [
         "foreclosure",
-        "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "sheriff_sale"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -515,8 +515,8 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -592,8 +592,8 @@
       "with_address": 1,
       "distress_sources": [
         "foreclosure",
-        "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "sheriff_sale"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -647,8 +647,8 @@
       "sheriff_sale_date": "2027-01-08",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 16,
-      "auction_countdown": "16 days left",
+      "auction_days_until": 15,
+      "auction_countdown": "15 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -723,8 +723,8 @@
       "with_address": 1,
       "distress_sources": [
         "foreclosure",
-        "sheriff_sale",
-        "tax_delinquent"
+        "tax_delinquent",
+        "sheriff_sale"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -778,7 +778,7 @@
       "sheriff_sale_date": "2027-01-29",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
@@ -856,9 +856,9 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
+        "vacant_land",
         "tax_delinquent",
-        "vacant_land"
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -988,9 +988,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
+        "vacant_land",
         "tax_delinquent",
-        "vacant_land"
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1122,9 +1122,9 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
+        "vacant_land",
         "tax_delinquent",
-        "vacant_land"
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1252,9 +1252,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
+        "vacant_land",
         "tax_delinquent",
-        "vacant_land"
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1382,9 +1382,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
+        "vacant_land",
         "tax_delinquent",
-        "vacant_land"
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1479,7 +1479,7 @@
     {
       "doc_num": "VACLAND-5103109",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -1513,9 +1513,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1564,8 +1564,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -1605,7 +1605,7 @@
     {
       "doc_num": "VACLAND-5401499",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -1639,9 +1639,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1690,8 +1690,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -1731,7 +1731,7 @@
     {
       "doc_num": "VACLAND-5103639",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -1764,9 +1764,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1815,8 +1815,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -1856,7 +1856,7 @@
     {
       "doc_num": "VACLAND-5104226",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -1889,9 +1889,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1940,8 +1940,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -1981,7 +1981,7 @@
     {
       "doc_num": "VACLAND-5402768",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-10",
@@ -2014,9 +2014,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "vacant_land",
-        "tax_delinquent"
+        "tax_delinquent",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -2065,8 +2065,8 @@
       "sheriff_sale_date": "2027-01-12",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 20,
-      "auction_countdown": "20 days left",
+      "auction_days_until": 19,
+      "auction_countdown": "19 days left",
       "auction_urgency": "gold",
       "foreclosure_stage": "",
       "foreclosure_case_number": "",
@@ -6989,8 +6989,8 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "cash_buyer",
-        "tax_delinquent"
+        "tax_delinquent",
+        "cash_buyer"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7250,8 +7250,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "cash_buyer",
-        "tax_delinquent"
+        "tax_delinquent",
+        "cash_buyer"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11030,8 +11030,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "cash_buyer",
-        "tax_delinquent"
+        "tax_delinquent",
+        "cash_buyer"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11157,8 +11157,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "cash_buyer",
-        "tax_delinquent"
+        "tax_delinquent",
+        "cash_buyer"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11284,8 +11284,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "cash_buyer",
-        "tax_delinquent"
+        "tax_delinquent",
+        "cash_buyer"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11631,7 +11631,7 @@
     {
       "doc_num": "VACLAND-0106396",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11754,7 +11754,7 @@
     {
       "doc_num": "VACLAND-0110364",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -11877,7 +11877,7 @@
     {
       "doc_num": "VACLAND-0113973",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12000,7 +12000,7 @@
     {
       "doc_num": "VACLAND-0208155",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12123,7 +12123,7 @@
     {
       "doc_num": "VACLAND-1400190",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12246,7 +12246,7 @@
     {
       "doc_num": "VACLAND-1910580",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12278,8 +12278,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "cash_buyer",
-        "tax_delinquent"
+        "tax_delinquent",
+        "cash_buyer"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12369,7 +12369,7 @@
     {
       "doc_num": "VACLAND-4100813",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12492,7 +12492,7 @@
     {
       "doc_num": "VACLAND-5400242",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12615,7 +12615,7 @@
     {
       "doc_num": "VACLAND-6010047",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-21",
@@ -12738,7 +12738,7 @@
     {
       "doc_num": "VACLAND-6743987",
       "doc_type": "VACLAND",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "VACLAND",
       "cat_label": "Vacant Land",
       "first_seen_date": "2026-12-04",
@@ -12822,7 +12822,7 @@
       "sheriff_sale_date": "2027-01-29",
       "appraised_value": null,
       "lender": "",
-      "auction_days_until": 37,
+      "auction_days_until": 36,
       "auction_countdown": "30+ days",
       "auction_urgency": "green",
       "foreclosure_stage": "",
