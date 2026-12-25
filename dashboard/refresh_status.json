@@ -12,14 +12,14 @@
   },
   "cuyahoga": {
     "data_updated_at": "2026-12-24T23:56:50+00:00",
-    "last_checked_at": "2026-12-24T23:57:40+00:00",
+    "last_checked_at": "2026-12-25T18:29:23+00:00",
     "source_dataset_date": "",
-    "status": "success_updated",
-    "message": "cuyahoga refresh ran and found updated data",
+    "status": "failed",
+    "message": "cuyahoga refresh command failed - see cuyahoga_daily_refresh.log",
     "records_before": 11802,
     "records_after": 11802,
     "new_today": 2,
-    "error": ""
+    "error": "Traceback (most recent call last):\n  File \"/home/runner/work/akron-summit-scraper/akron-summit-scraper/scraper/counties/cuyahoga.py\", line 2181, in <module>\n    main()\n  File \"/home/runner/work/akron-summit-scraper/akron-summit-scraper/scraper/counties/cuyahoga.py\", line 2151, in main\n    result = enrich_foreclosure_stack(max(1, min(args.property_limit, 750)), max(1, min(args.sale_date_limit, 90)))\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
   },
   "montgomery": {
     "data_updated_at": "2026-06-04",
