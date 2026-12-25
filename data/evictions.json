@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-25T18:28:56.778335+00:00",
+  "fetched_at": "2026-12-25T23:43:30.626625+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "evictions",
   "description": "\ud83d\udeaa Eviction filings \u2014 landlords offloading problem properties",
-  "total": 98,
+  "total": 99,
   "records": [
     {
       "doc_num": "EVIC-0001",
@@ -1547,7 +1547,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-14",
       "pulled_date": "2026-06-14",
-      "owner": "Terron Thompson",
+      "owner": "Kenneth W Kessie",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -1566,8 +1566,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -1660,12 +1660,12 @@
     {
       "doc_num": "EVIC-0015",
       "doc_type": "EVICTION",
-      "filed": "2026-12-24",
+      "filed": "2026-12-25",
       "cat": "EVICTION",
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Donnell Bell",
+      "owner": "Terron Thompson",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -1783,7 +1783,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "James M. Winstead",
+      "owner": "Donnell Bell",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -1901,7 +1901,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Annamarie J Manning",
+      "owner": "James M. Winstead",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -1920,8 +1920,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -2019,7 +2019,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Sarah Francis",
+      "owner": "Annamarie J Manning",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2038,8 +2038,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -2137,7 +2137,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Daniel Peterson",
+      "owner": "Sarah Francis",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2156,8 +2156,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -2255,7 +2255,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Nyema Bedell",
+      "owner": "Daniel Peterson",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2274,8 +2274,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -2373,7 +2373,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Komlavi Atsou",
+      "owner": "Nyema Bedell",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2486,12 +2486,12 @@
     {
       "doc_num": "EVIC-0022",
       "doc_type": "EVICTION",
-      "filed": "2026-12-23",
+      "filed": "2026-12-24",
       "cat": "EVICTION",
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-11",
       "pulled_date": "2026-06-11",
-      "owner": "Bud'S Construction, Llc",
+      "owner": "Komlavi Atsou",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2507,12 +2507,11 @@
       "flags": [
         "Low Priority",
         "Eviction filed",
-        "New this week",
-        "LLC / corp owner"
+        "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -2610,7 +2609,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Sasha Klim",
+      "owner": "Bud'S Construction, Llc",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2626,11 +2625,12 @@
       "flags": [
         "Low Priority",
         "Eviction filed",
-        "New this week"
+        "New this week",
+        "LLC / corp owner"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -2728,7 +2728,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "State Of Ohio/Summit County Prosecutor",
+      "owner": "Sasha Klim",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2846,7 +2846,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "David D Kent",
+      "owner": "State Of Ohio/Summit County Prosecutor",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2964,7 +2964,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Mary Ellison",
+      "owner": "David D Kent",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -2983,8 +2983,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -3082,7 +3082,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Lillie F Harrison",
+      "owner": "Mary Ellison",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3101,8 +3101,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -3200,7 +3200,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Jennifer L Daerr",
+      "owner": "Lillie F Harrison",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3219,8 +3219,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -3318,7 +3318,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Samuel Jarvis",
+      "owner": "Jennifer L Daerr",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3337,8 +3337,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -3436,7 +3436,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Timothy Ritley",
+      "owner": "Samuel Jarvis",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3455,8 +3455,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -3554,7 +3554,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Clinton Chamber Of Commerce",
+      "owner": "Timothy Ritley",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3672,7 +3672,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Roche Diagnostics Corporation",
+      "owner": "Clinton Chamber Of Commerce",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3691,8 +3691,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -3790,7 +3790,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Lance Tomasko",
+      "owner": "Roche Diagnostics Corporation",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3809,8 +3809,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -3908,7 +3908,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Conrad'S Tire Service, Llc",
+      "owner": "Lance Tomasko",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -3924,8 +3924,7 @@
       "flags": [
         "Low Priority",
         "Eviction filed",
-        "New this week",
-        "LLC / corp owner"
+        "New this week"
       ],
       "score": 53,
       "match_method": "unmatched",
@@ -4022,12 +4021,12 @@
     {
       "doc_num": "EVIC-0035",
       "doc_type": "EVICTION",
-      "filed": "2026-12-22",
+      "filed": "2026-12-23",
       "cat": "EVICTION",
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Oudomxay Sisouphanh",
+      "owner": "Conrad'S Tire Service, Llc",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4043,11 +4042,12 @@
       "flags": [
         "Low Priority",
         "Eviction filed",
-        "New this week"
+        "New this week",
+        "LLC / corp owner"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -4145,7 +4145,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Gregory M. Beddell",
+      "owner": "Oudomxay Sisouphanh",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4263,7 +4263,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Cutting Edge Industries",
+      "owner": "Gregory M. Beddell",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4282,8 +4282,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -4381,7 +4381,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Dennis J. Gardella",
+      "owner": "Cutting Edge Industries",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4400,8 +4400,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -4499,7 +4499,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "Akron Regional Hospital Llc",
+      "owner": "Dennis J. Gardella",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4617,7 +4617,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-15",
       "pulled_date": "2026-06-15",
-      "owner": "William D German",
+      "owner": "Akron Regional Hospital Llc",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4735,7 +4735,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Tyrell S Perry",
+      "owner": "William D German",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4853,7 +4853,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Live Nation Worldwide, Inc.",
+      "owner": "Tyrell S Perry",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4869,12 +4869,11 @@
       "flags": [
         "Low Priority",
         "Eviction filed",
-        "New this week",
-        "LLC / corp owner"
+        "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -4972,7 +4971,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Terrell Mcclain",
+      "owner": "Live Nation Worldwide, Inc.",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -4988,11 +4987,12 @@
       "flags": [
         "Low Priority",
         "Eviction filed",
-        "New this week"
+        "New this week",
+        "LLC / corp owner"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -5090,7 +5090,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Jeffrey L. Hall, Individua",
+      "owner": "Terrell Mcclain",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5109,8 +5109,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -5208,7 +5208,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Tabatha Whewell",
+      "owner": "Jeffrey L. Hall, Individua",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5227,8 +5227,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -5326,7 +5326,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Mark Schildhouse",
+      "owner": "Tabatha Whewell",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5345,8 +5345,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -5444,7 +5444,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Cathy M Conant",
+      "owner": "Mark Schildhouse",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5562,7 +5562,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Akron Massillon Rental Ho",
+      "owner": "Cathy M Conant",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5581,8 +5581,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -5680,7 +5680,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Victoria Nicole Russell",
+      "owner": "Akron Massillon Rental Ho",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5798,7 +5798,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Unknown Spouse, If An",
+      "owner": "Victoria Nicole Russell",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5916,7 +5916,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Sylvia Adams",
+      "owner": "Unknown Spouse, If An",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -5935,8 +5935,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -6034,7 +6034,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Shawn Lamar Strode",
+      "owner": "Sylvia Adams",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6053,8 +6053,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -6152,7 +6152,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Diana K Kovack",
+      "owner": "Shawn Lamar Strode",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6171,8 +6171,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -6270,7 +6270,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Ricky Santiago-Ortiz",
+      "owner": "Diana K Kovack",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6289,8 +6289,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -6388,7 +6388,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Keith Beamer",
+      "owner": "Ricky Santiago-Ortiz",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6407,8 +6407,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -6506,7 +6506,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Skylar Edwin Whan",
+      "owner": "Keith Beamer",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6624,7 +6624,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Stephen T Skalsky",
+      "owner": "Skylar Edwin Whan",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6742,7 +6742,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Jamie Mccafferty",
+      "owner": "Stephen T Skalsky",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6860,7 +6860,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-16",
       "pulled_date": "2026-06-16",
-      "owner": "Richard Gum",
+      "owner": "Jamie Mccafferty",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6978,7 +6978,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Stansberry Tina",
+      "owner": "Richard Gum",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -6997,8 +6997,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -7096,7 +7096,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Luberta A Banks",
+      "owner": "Stansberry Tina",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -7214,7 +7214,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Jaunae Golden",
+      "owner": "Luberta A Banks",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -7332,7 +7332,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Terrance L Rucker Ii",
+      "owner": "Jaunae Golden",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -7450,7 +7450,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Kenneth Novak",
+      "owner": "Terrance L Rucker Ii",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -7568,7 +7568,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Anne Rybak",
+      "owner": "Kenneth Novak",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -7686,7 +7686,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Kari Kurko",
+      "owner": "Anne Rybak",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -7705,8 +7705,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -7804,7 +7804,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Charles L Gallo",
+      "owner": "Kari Kurko",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -7823,8 +7823,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -7922,7 +7922,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Renee Vital",
+      "owner": "Charles L Gallo",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8040,7 +8040,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Jennifer Moles",
+      "owner": "Renee Vital",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8059,8 +8059,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -8158,7 +8158,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Michael Korim",
+      "owner": "Jennifer Moles",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8276,7 +8276,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Ashley D Roberts",
+      "owner": "Michael Korim",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8295,8 +8295,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -8394,7 +8394,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Rebecca L Donatelli",
+      "owner": "Ashley D Roberts",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8512,7 +8512,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Ashley Ambrose",
+      "owner": "Rebecca L Donatelli",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8630,7 +8630,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Deepak Chhetri",
+      "owner": "Ashley Ambrose",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8748,7 +8748,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-22",
       "pulled_date": "2026-06-22",
-      "owner": "Janet Baker",
+      "owner": "Deepak Chhetri",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8866,7 +8866,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Ronda R Bush",
+      "owner": "Janet Baker",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -8885,8 +8885,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -8984,7 +8984,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "William A Camp",
+      "owner": "Ronda R Bush",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9003,8 +9003,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -9097,12 +9097,12 @@
     {
       "doc_num": "EVIC-0078",
       "doc_type": "EVICTION",
-      "filed": "2026-12-21",
+      "filed": "2026-12-22",
       "cat": "EVICTION",
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Koby C Peace",
+      "owner": "William A Camp",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9220,7 +9220,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Roger Hill",
+      "owner": "Koby C Peace",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9338,7 +9338,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Tyler J Westfall",
+      "owner": "Roger Hill",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9357,8 +9357,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -9456,7 +9456,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Todd Wilmoth",
+      "owner": "Tyler J Westfall",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9475,8 +9475,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -9574,7 +9574,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Bob V Rovtar",
+      "owner": "Todd Wilmoth",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9593,8 +9593,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -9692,7 +9692,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Jasmine Moss",
+      "owner": "Bob V Rovtar",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9711,8 +9711,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -9810,7 +9810,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "State Farm Mutual Automobile Insurance",
+      "owner": "Jasmine Moss",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -9829,8 +9829,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -9928,7 +9928,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Ricky W. Ravert",
+      "owner": "State Farm Mutual Automobile Insurance",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10046,7 +10046,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Lucia Pitino",
+      "owner": "Ricky W. Ravert",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10164,7 +10164,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Brandon Vandal",
+      "owner": "Lucia Pitino",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10282,7 +10282,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Riverside Community Urban Redevelopment",
+      "owner": "Brandon Vandal",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10301,8 +10301,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -10400,7 +10400,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Maureen A Steele",
+      "owner": "Riverside Community Urban Redevelopment",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10518,7 +10518,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "John Eric Chafe",
+      "owner": "Maureen A Steele",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10537,8 +10537,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -10636,7 +10636,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Brandon R Gower",
+      "owner": "John Eric Chafe",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10655,8 +10655,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -10754,7 +10754,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Jennifer A Kurtz",
+      "owner": "Brandon R Gower",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10773,8 +10773,8 @@
         "New this week"
       ],
       "score": 53,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -10867,12 +10867,12 @@
     {
       "doc_num": "EVIC-0093",
       "doc_type": "EVICTION",
-      "filed": "2026-12-18",
+      "filed": "2026-12-21",
       "cat": "EVICTION",
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Chad Coots",
+      "owner": "Jennifer A Kurtz",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -10985,12 +10985,12 @@
     {
       "doc_num": "EVIC-0094",
       "doc_type": "EVICTION",
-      "filed": "2026-12-17",
+      "filed": "2026-12-18",
       "cat": "EVICTION",
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Christopher N Workman",
+      "owner": "Chad Coots",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -11005,11 +11005,12 @@
       "clerk_url": "https://newcivilfilings.summitoh.net/",
       "flags": [
         "Low Priority",
-        "Eviction filed"
+        "Eviction filed",
+        "New this week"
       ],
-      "score": 48,
-      "match_method": "eviction_blazor",
-      "match_score": 0.85,
+      "score": 53,
+      "match_method": "unmatched",
+      "match_score": 0.0,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -11107,7 +11108,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Shayna L Psihountakis",
+      "owner": "Christopher N Workman",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -11224,7 +11225,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "James P Thomas",
+      "owner": "Shayna L Psihountakis",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -11341,7 +11342,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Lorie Finney",
+      "owner": "James P Thomas",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -11359,8 +11360,8 @@
         "Eviction filed"
       ],
       "score": 48,
-      "match_method": "unmatched",
-      "match_score": 0.0,
+      "match_method": "eviction_blazor",
+      "match_score": 0.85,
       "with_address": 0,
       "distress_sources": [
         "eviction"
@@ -11458,7 +11459,7 @@
       "cat_label": "Eviction",
       "first_seen_date": "2026-06-23",
       "pulled_date": "2026-06-23",
-      "owner": "Nicholas P Haren",
+      "owner": "Lorie Finney",
       "grantee": "",
       "amount": null,
       "legal": "",
@@ -11514,6 +11515,123 @@
       "traced_mailing_zip": "",
       "skip_trace_status": "no_hit",
       "skip_trace_timestamp": "2026-05-21T11:13:41.894496Z",
+      "has_phone": false,
+      "has_email": false,
+      "assessed_value": null,
+      "estimated_value": null,
+      "last_sale_price": null,
+      "last_sale_year": null,
+      "est_mortgage_balance": null,
+      "est_equity": null,
+      "est_arrears": null,
+      "est_payoff": null,
+      "subject_to_score": 0,
+      "mortgage_signals": [],
+      "sheriff_sale_date": "",
+      "appraised_value": null,
+      "lender": "",
+      "auction_days_until": null,
+      "auction_countdown": "",
+      "auction_urgency": "",
+      "foreclosure_stage": "",
+      "foreclosure_case_number": "",
+      "foreclosure_notice_date": "",
+      "code_violation_case": "",
+      "code_violation_date": "",
+      "decedent_name": "",
+      "executor_name": "",
+      "executor_state": "",
+      "estate_value": null,
+      "is_inherited": false,
+      "bedrooms": null,
+      "bathrooms": null,
+      "square_feet": null,
+      "buyer_purchase_count": 0,
+      "buyer_unique_parcels": 0,
+      "buyer_last_purchase_date": "",
+      "buyer_avg_purchase_price": null,
+      "buyer_total_purchase_volume": null,
+      "buyer_zips": [],
+      "buyer_property_addresses": [],
+      "buyer_type": "",
+      "rental_complaint": false,
+      "rental_complaint_source": "",
+      "rental_complaint_date": "",
+      "rental_case_number": "",
+      "rental_complaint_open_count": 0,
+      "rental_complaint_resolved_count": 0,
+      "rental_complaint_total_count": 0,
+      "landlord_pain": false,
+      "tired_landlord_plus": false,
+      "tired_landlord_reasons": [],
+      "owner_property_count": 0,
+      "repeat_distress_owner": false,
+      "portfolio_owner": false
+    },
+    {
+      "doc_num": "EVIC-0099",
+      "doc_type": "EVICTION",
+      "filed": "2026-12-17",
+      "cat": "EVICTION",
+      "cat_label": "Eviction",
+      "first_seen_date": "2026-06-23",
+      "pulled_date": "2026-06-23",
+      "owner": "Nicholas P Haren",
+      "grantee": "",
+      "amount": null,
+      "legal": "",
+      "prop_address": "",
+      "prop_city": "Akron",
+      "prop_state": "OH",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "https://newcivilfilings.summitoh.net/",
+      "flags": [
+        "Low Priority",
+        "Eviction filed"
+      ],
+      "score": 48,
+      "match_method": "unmatched",
+      "match_score": 0.0,
+      "with_address": 0,
+      "distress_sources": [
+        "eviction"
+      ],
+      "distress_count": 1,
+      "hot_stack": false,
+      "luc": "",
+      "acres": "",
+      "is_vacant_land": false,
+      "is_vacant_home": false,
+      "is_absentee": false,
+      "is_out_of_state": false,
+      "parcel_id": "",
+      "phones": [],
+      "phone_types": [],
+      "emails": [],
+      "skip_trace_source": "Tracerfy",
+      "traced_owner_name": "",
+      "traced_owner": "",
+      "traced_phones": [],
+      "traced_phone_types": [],
+      "traced_emails": [],
+      "phone_primary": "",
+      "phone_primary_type": "",
+      "phone_secondary": "",
+      "phone_secondary_type": "",
+      "phone_tertiary": "",
+      "phone_tertiary_type": "",
+      "email_primary": "",
+      "traced_email": "",
+      "traced_mailing_address": "",
+      "traced_mailing_city": "",
+      "traced_mailing_state": "",
+      "traced_mailing_zip": "",
+      "skip_trace_status": "no_hit",
+      "skip_trace_timestamp": "2026-05-21T11:13:41.894554Z",
       "has_phone": false,
       "has_email": false,
       "assessed_value": null,
