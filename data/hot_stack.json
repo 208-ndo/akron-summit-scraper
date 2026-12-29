@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T02:47:34.631035+00:00",
+  "fetched_at": "2026-12-29T19:47:19.631975+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "hot_stack",
   "description": "\ud83d\udd25 2+ distress signals \u2014 highest priority",
@@ -46,9 +46,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -192,9 +192,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -326,9 +326,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "cash_buyer",
-        "sheriff_sale"
+        "sheriff_sale",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -460,9 +460,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -594,9 +594,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -727,9 +727,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -858,9 +858,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -992,9 +992,9 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1124,9 +1124,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1258,9 +1258,9 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1388,9 +1388,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1518,9 +1518,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1625,11 +1625,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "1743 RONALD RD",
-      "prop_city": "",
+      "prop_city": "Akron",
       "prop_state": "OH",
       "prop_zip": "44312",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Akron",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -1649,9 +1649,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1751,13 +1751,13 @@
       "amount": null,
       "legal": "",
       "prop_address": "MARTHA AVE",
-      "prop_city": "",
+      "prop_city": "Smartfile Change Aiw",
       "prop_state": "OH",
       "prop_zip": "44250",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Smartfile Change Aiw",
       "mail_state": "OH",
-      "mail_zip": "",
+      "mail_zip": "P01111",
       "clerk_url": "",
       "flags": [
         "Call First",
@@ -1775,9 +1775,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1877,11 +1877,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "614 JUNIOR AVE",
-      "prop_city": "",
+      "prop_city": "Akron",
       "prop_state": "OH",
       "prop_zip": "44312",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Akron",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -1900,9 +1900,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -2002,11 +2002,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "2963 OLD HOME RD",
-      "prop_city": "",
+      "prop_city": "Akron",
       "prop_state": "OH",
       "prop_zip": "44312",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Akron",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -2025,9 +2025,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -2127,11 +2127,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "1450 7TH ST",
-      "prop_city": "",
+      "prop_city": "Lakemore",
       "prop_state": "OH",
       "prop_zip": "44250",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Lakemore",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -2150,9 +2150,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "vacant_land",
         "foreclosure",
-        "tax_delinquent",
-        "vacant_land"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -3867,8 +3867,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7002,8 +7002,8 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7133,8 +7133,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7263,8 +7263,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -7393,8 +7393,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -10663,8 +10663,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -10792,8 +10792,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
-        "sheriff_sale"
+        "sheriff_sale",
+        "foreclosure"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -10921,8 +10921,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11049,8 +11049,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11178,8 +11178,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11305,8 +11305,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11534,7 +11534,7 @@
       "amount": 4886.71,
       "legal": "",
       "prop_address": "ACKERS AVE",
-      "prop_city": "",
+      "prop_city": "Uniontown",
       "prop_state": "OH",
       "prop_zip": "",
       "mail_address": "2745 EAVER ST",
@@ -11556,8 +11556,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "vacant_land"
+        "vacant_land",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11662,11 +11662,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "CLEVELAND CT",
-      "prop_city": "",
+      "prop_city": "Barberton",
       "prop_state": "OH",
       "prop_zip": "44203",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Barberton",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -11684,8 +11684,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11785,11 +11785,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "CLEVELAND CT",
-      "prop_city": "",
+      "prop_city": "Cuyahoga Falls",
       "prop_state": "OH",
       "prop_zip": "44203",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Cuyahoga Falls",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -11807,8 +11807,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -11908,11 +11908,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "CAROLINE AVE",
-      "prop_city": "",
+      "prop_city": "Barberton",
       "prop_state": "OH",
       "prop_zip": "44203",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Barberton",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -11930,8 +11930,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12031,11 +12031,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "OHIO AVE",
-      "prop_city": "",
+      "prop_city": "Fixed Per Conveyance Hw",
       "prop_state": "OH",
       "prop_zip": "",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Fixed Per Conveyance Hw",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -12053,8 +12053,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12154,13 +12154,13 @@
       "amount": null,
       "legal": "",
       "prop_address": "BRANDYWINE RD",
-      "prop_city": "",
+      "prop_city": "Hudson",
       "prop_state": "OH",
       "prop_zip": "44236",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Hudson",
       "mail_state": "OH",
-      "mail_zip": "",
+      "mail_zip": "W50151",
       "clerk_url": "",
       "flags": [
         "Research More",
@@ -12176,8 +12176,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12277,11 +12277,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "PORTAGE LAKES DR",
-      "prop_city": "",
+      "prop_city": "Akron",
       "prop_state": "OH",
       "prop_zip": "44319",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Akron",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -12299,8 +12299,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12400,13 +12400,13 @@
       "amount": null,
       "legal": "",
       "prop_address": "ELECTRIC BLVD",
-      "prop_city": "",
+      "prop_city": "Ravenna",
       "prop_state": "OH",
       "prop_zip": "44067",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Ravenna",
       "mail_state": "OH",
-      "mail_zip": "",
+      "mail_zip": "K15757",
       "clerk_url": "",
       "flags": [
         "Research More",
@@ -12422,8 +12422,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12523,13 +12523,13 @@
       "amount": null,
       "legal": "",
       "prop_address": "LAKESIDE DR",
-      "prop_city": "",
+      "prop_city": "Akron",
       "prop_state": "OH",
       "prop_zip": "",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Akron",
       "mail_state": "OH",
-      "mail_zip": "",
+      "mail_zip": "R24325",
       "clerk_url": "",
       "flags": [
         "Research More",
@@ -12545,8 +12545,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12646,11 +12646,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "OLALLA AVE",
-      "prop_city": "",
+      "prop_city": "Tallmadge",
       "prop_state": "OH",
       "prop_zip": "44278",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Tallmadge",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -12668,8 +12668,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -12769,11 +12769,11 @@
       "amount": null,
       "legal": "",
       "prop_address": "640 CROSBY ST",
-      "prop_city": "",
+      "prop_city": "Cleveland",
       "prop_state": "OH",
       "prop_zip": "44302",
       "mail_address": "",
-      "mail_city": "",
+      "mail_city": "Cleveland",
       "mail_state": "OH",
       "mail_zip": "",
       "clerk_url": "",
@@ -12793,8 +12793,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
-        "sheriff_sale"
+        "sheriff_sale",
+        "foreclosure"
       ],
       "distress_count": 2,
       "hot_stack": true,

@@ -7636,5 +7636,57 @@
     "rental_complaint": false,
     "raw_text": "Property Details Akron Rental Information Search Property Address 1310 Arnold Ave Akron, OH 44305 Property Owner Cape Blanco LLC Call owner Complaints (last two years) 0 Open complaints 0 Resolved complaints Contact Us City of Akron 311 Akron, Ohio 2023 All Rights Reserved",
     "checked_at": "2026-12-21T21:15:44.564476+00:00"
+  },
+  "1310 WILBUR": {
+    "source_url": "https://ari.akronohio.gov/propertyDetails?id=53294",
+    "address": "1310 Wilbur Ave Akron, OH 44301",
+    "owner": "Chapman, Bonnie L.(Estate)",
+    "open_complaints": 0,
+    "resolved_complaints": 0,
+    "rental_complaint": false,
+    "raw_text": "Property Details Akron Rental Information Search Property Address 1310 Wilbur Ave Akron, OH 44301 Property Owner Chapman, Bonnie L.(Estate) Complaints (last two years) 0 Open complaints 0 Resolved complaints Contact Us City of Akron 311 Akron, Ohio 2023 All Rights Reserved",
+    "checked_at": "2026-12-29T19:46:49.198712+00:00"
+  },
+  "1312 WOOSTER": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "1312 WOOSTER RD",
+    "checked_at": "2026-12-29T19:46:49.522934+00:00"
+  },
+  "1316 WATERLOO": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "1316 WATERLOO RD",
+    "checked_at": "2026-12-29T19:46:49.836845+00:00"
+  },
+  "1318 BIG FALLS": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "1318 BIG FALLS AVE",
+    "checked_at": "2026-12-29T19:46:50.159875+00:00"
+  },
+  "132 BURTON": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "132 BURTON AVE",
+    "checked_at": "2026-12-29T19:46:50.469418+00:00"
+  },
+  "132 E WARNER": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "132 E WARNER RD",
+    "checked_at": "2026-12-29T19:46:50.791544+00:00"
+  },
+  "1320 KOHLER": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "1320 KOHLER AVE",
+    "checked_at": "2026-12-29T19:46:51.098889+00:00"
+  },
+  "1321 VANE": {
+    "rental_complaint": false,
+    "source_url": "https://ari.akronohio.gov/",
+    "searched_address": "1321 VANE AVE",
+    "checked_at": "2026-12-29T19:46:51.418934+00:00"
   }
 }

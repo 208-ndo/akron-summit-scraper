@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-29T02:47:35.977590+00:00",
+  "fetched_at": "2026-12-29T19:47:22.577436+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "subject_to",
   "description": "\ud83c\udfaf Subject-to acquisition candidates (score \u226550)",
-  "total": 2115,
+  "total": 2116,
   "records": [
     {
       "doc_num": "CV2024 11 5136",
@@ -46,9 +46,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -192,9 +192,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -326,9 +326,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "foreclosure",
         "cash_buyer",
-        "sheriff_sale"
+        "sheriff_sale",
+        "foreclosure"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -460,9 +460,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -594,9 +594,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -727,9 +727,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -858,9 +858,9 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
+        "sheriff_sale",
         "foreclosure",
-        "tax_delinquent",
-        "sheriff_sale"
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -2580,8 +2580,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -5715,8 +5715,8 @@
       "match_score": 0.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -5846,8 +5846,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -5976,8 +5976,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -6106,8 +6106,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -9376,8 +9376,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
-        "cash_buyer"
+        "cash_buyer",
+        "tax_delinquent"
       ],
       "distress_count": 2,
       "hot_stack": true,
@@ -53546,6 +53546,137 @@
       "bedrooms": 2.0,
       "bathrooms": 1.0,
       "square_feet": 880,
+      "buyer_purchase_count": 0,
+      "buyer_unique_parcels": 0,
+      "buyer_last_purchase_date": "",
+      "buyer_avg_purchase_price": null,
+      "buyer_total_purchase_volume": null,
+      "buyer_zips": [],
+      "buyer_property_addresses": [],
+      "buyer_type": "",
+      "rental_complaint": false,
+      "rental_complaint_source": "",
+      "rental_complaint_date": "",
+      "rental_case_number": "",
+      "rental_complaint_open_count": 0,
+      "rental_complaint_resolved_count": 0,
+      "rental_complaint_total_count": 0,
+      "landlord_pain": false,
+      "tired_landlord_plus": false,
+      "tired_landlord_reasons": [],
+      "owner_property_count": 0,
+      "repeat_distress_owner": false,
+      "portfolio_owner": false
+    },
+    {
+      "doc_num": "TAX-6003171",
+      "doc_type": "TAX",
+      "filed": "",
+      "cat": "TAX",
+      "cat_label": "Tax Delinquent",
+      "first_seen_date": "2026-12-21",
+      "pulled_date": "2026-12-21",
+      "owner": "Orakpo Investments Ohio Llc",
+      "grantee": "",
+      "amount": 1161.97,
+      "legal": "",
+      "prop_address": "397 SOUTH AVE",
+      "prop_city": "",
+      "prop_state": "OH",
+      "prop_zip": "44278",
+      "mail_address": "397 SOUTH AVE",
+      "mail_city": "TALLMADGE",
+      "mail_state": "TX",
+      "mail_zip": "44278",
+      "clerk_url": "https://www.akronlegalnews.com/notices/delinquent_taxes_detail/8079",
+      "flags": [
+        "Low Priority",
+        "Tax delinquent",
+        "Residential",
+        "Absentee owner",
+        "Out-of-state owner",
+        "Low Equity",
+        "\ud83c\udfaf Subject-To Candidate",
+        "\u2b50 Prime Subject-To"
+      ],
+      "score": 100,
+      "match_method": "tax_delinquent_direct",
+      "match_score": 1.0,
+      "with_address": 1,
+      "distress_sources": [
+        "tax_delinquent"
+      ],
+      "distress_count": 1,
+      "hot_stack": false,
+      "luc": "510",
+      "acres": ".5300",
+      "is_vacant_land": false,
+      "is_vacant_home": false,
+      "is_absentee": true,
+      "is_out_of_state": true,
+      "parcel_id": "6003171",
+      "phones": [],
+      "phone_types": [],
+      "emails": [],
+      "skip_trace_source": "Tracerfy",
+      "traced_owner_name": "",
+      "traced_owner": "",
+      "traced_phones": [],
+      "traced_phone_types": [],
+      "traced_emails": [],
+      "phone_primary": "",
+      "phone_primary_type": "",
+      "phone_secondary": "",
+      "phone_secondary_type": "",
+      "phone_tertiary": "",
+      "phone_tertiary_type": "",
+      "email_primary": "",
+      "traced_email": "",
+      "traced_mailing_address": "",
+      "traced_mailing_city": "",
+      "traced_mailing_state": "",
+      "traced_mailing_zip": "",
+      "skip_trace_status": "no_hit",
+      "skip_trace_timestamp": "2026-12-21T21:16:11.560135Z",
+      "has_phone": false,
+      "has_email": false,
+      "assessed_value": 22300.0,
+      "estimated_value": 63714.0,
+      "last_sale_price": null,
+      "last_sale_year": null,
+      "est_mortgage_balance": 31857.0,
+      "est_equity": 30695.03,
+      "est_arrears": 1161.97,
+      "est_payoff": 33018.97,
+      "subject_to_score": 70,
+      "mortgage_signals": [
+        "Value source: county market estimate",
+        "Known tax debt ~$1,162",
+        "Mortgage estimate: no sale history, assumes 50% LTV",
+        "Moderate net equity",
+        "Absentee owner",
+        "Out-of-state owner",
+        "LTV <70%"
+      ],
+      "sheriff_sale_date": "",
+      "appraised_value": null,
+      "lender": "",
+      "auction_days_until": null,
+      "auction_countdown": "",
+      "auction_urgency": "",
+      "foreclosure_stage": "",
+      "foreclosure_case_number": "",
+      "foreclosure_notice_date": "",
+      "code_violation_case": "",
+      "code_violation_date": "",
+      "decedent_name": "",
+      "executor_name": "",
+      "executor_state": "",
+      "estate_value": null,
+      "is_inherited": false,
+      "bedrooms": 4.0,
+      "bathrooms": 1.0,
+      "square_feet": 1682,
       "buyer_purchase_count": 0,
       "buyer_unique_parcels": 0,
       "buyer_last_purchase_date": "",
