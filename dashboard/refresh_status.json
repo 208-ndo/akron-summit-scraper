@@ -1,13 +1,13 @@
 {
   "summit": {
-    "data_updated_at": "2026-12-30T01:08:29.774285+00:00",
-    "last_checked_at": "2026-12-30T01:09:01+00:00",
+    "data_updated_at": "2026-12-30T19:09:32.635170+00:00",
+    "last_checked_at": "2026-12-30T19:10:03+00:00",
     "source_dataset_date": "",
     "status": "success_updated",
     "message": "summit refresh ran and found updated data",
-    "records_before": 58099,
-    "records_after": 57678,
-    "new_today": 3,
+    "records_before": 57678,
+    "records_after": 57762,
+    "new_today": 16,
     "error": ""
   },
   "cuyahoga": {

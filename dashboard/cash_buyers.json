@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T01:08:50.849854+00:00",
+  "fetched_at": "2026-12-30T19:09:51.892805+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "cash_buyers",
   "description": "Investor buyers who purchased 3+ unique properties in the last 12 months",
@@ -10968,8 +10968,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "sheriff_sale",
         "foreclosure",
+        "sheriff_sale",
         "cash_buyer"
       ],
       "distress_count": 3,
