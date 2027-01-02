@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T01:05:28.633026+00:00",
+  "fetched_at": "2027-01-02T18:04:42.123344+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "hot_stack",
   "description": "\ud83d\udd25 2+ distress signals \u2014 highest priority",
@@ -47,8 +47,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -193,8 +193,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -327,8 +327,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "cash_buyer",
-        "foreclosure"
+        "foreclosure",
+        "cash_buyer"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -461,8 +461,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -595,8 +595,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -728,8 +728,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -859,8 +859,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -1649,8 +1649,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
+        "tax_delinquent",
         "vacant_land"
       ],
       "distress_count": 3,
@@ -1775,8 +1775,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
+        "tax_delinquent",
         "vacant_land"
       ],
       "distress_count": 3,
@@ -1900,8 +1900,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
+        "tax_delinquent",
         "vacant_land"
       ],
       "distress_count": 3,
@@ -2025,8 +2025,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
+        "tax_delinquent",
         "vacant_land"
       ],
       "distress_count": 3,
@@ -2150,8 +2150,8 @@
       "match_score": 1.0,
       "with_address": 1,
       "distress_sources": [
-        "tax_delinquent",
         "foreclosure",
+        "tax_delinquent",
         "vacant_land"
       ],
       "distress_count": 3,

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T01:05:28.656529+00:00",
+  "fetched_at": "2027-01-02T18:04:42.154655+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "sheriff_sales",
   "description": "\u26a1 Properties scheduled for sheriff auction \u2014 days from losing everything",
@@ -47,8 +47,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -193,8 +193,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -327,8 +327,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "cash_buyer",
-        "foreclosure"
+        "foreclosure",
+        "cash_buyer"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -461,8 +461,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,

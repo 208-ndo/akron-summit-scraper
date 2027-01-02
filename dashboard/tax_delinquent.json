@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T01:05:28.672971+00:00",
+  "fetched_at": "2027-01-02T18:04:42.178464+00:00",
   "source": "Akron / Summit County, Ohio",
   "category": "tax_delinquent",
   "description": "\ud83d\udcb0 Residential properties with unpaid property taxes",
@@ -47,8 +47,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -193,8 +193,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -327,8 +327,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -461,8 +461,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -594,8 +594,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
@@ -725,8 +725,8 @@
       "with_address": 1,
       "distress_sources": [
         "sheriff_sale",
-        "tax_delinquent",
-        "foreclosure"
+        "foreclosure",
+        "tax_delinquent"
       ],
       "distress_count": 3,
       "hot_stack": true,
